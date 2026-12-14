@@ -1,0 +1,25 @@
+name: Signaler un problème
+description: Décrire un défaut reproductible de StreamLine
+body:
+  - type: markdown
+    attributes:
+      value: "Les signalements sont publics. Ne joignez ni lien de flux, ni compte, ni playlist, ni journal brut."
+  - type: dropdown
+    id: platform
+    attributes:
+      label: Plateforme
+      options: [Windows, LG webOS, Android TV, Google TV, Fire TV]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Modèle, version du système et version de StreamLine
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Étapes, résultat attendu et résultat observé
+    validations:
+      required: true

@@ -1,0 +1,39 @@
+name: Publier après validation
+on:
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Tag du brouillon signé
+        required: true
+      approval:
+        description: Recopier PUBLIER suivi d’un espace et du tag
+        required: true
+permissions:
+  contents: read
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    environment: production
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Contrôler le brouillon puis rendre publique cette seule version
+        env:
+          TAG: ${{ inputs.tag }}
+          CONFIRM: ${{ inputs.approval }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          [[ "$TAG" =~ ^(windows|webos|android-tv)-v[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          [[ "$CONFIRM" == "PUBLIER $TAG" ]]
+          [[ "$(gh release view "$TAG" --json isDraft --jq .isDraft)" == true ]]
+          gh release download "$TAG" -D "$RUNNER_TEMP/files"
+          node .github/scripts/verify.cjs "$RUNNER_TEMP/files" "$TAG"
+          gh release edit "$TAG" --draft=false --prerelease=false --latest=false

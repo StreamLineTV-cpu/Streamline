@@ -1,0 +1,54 @@
+<p align="center"><img src="assets/banner.svg" alt="StreamLine — Le direct, vos films et vos séries au même endroit." width="100%"></p>
+
+<p align="center"><a href="#téléchargements">Téléchargements</a> · <a href="docs/installation.md">Installation</a> · <a href="#en-images">Captures</a> · <a href="CHANGELOG.md">Versions</a> · <a href="#assistance">Assistance</a></p>
+
+StreamLine réunit les chaînes, le guide des programmes et la vidéo à la demande de votre abonnement Xtream Codes. Parcourez les chaînes avec un aperçu muet, ouvrez le direct en plein écran ou reprenez un épisode là où vous l’avez laissé.
+
+Les favoris, l’historique et les réglages restent sur votre appareil. Vous pouvez retirer un titre de **Continuer à regarder** en conservant sa position de lecture. Les pistes audio, les sous-titres et le guide dépendent du fournisseur et de l’appareil.
+
+## Téléchargements
+
+**Aucune version stable n’a encore été publiée sur ce canal.** Les programmes validés seront disponibles dans [GitHub Releases](https://github.com/StreamLineTV-cpu/Streamline/releases). Chaque publication regroupe un seul installateur, ses notes, son empreinte SHA-256 et son manifeste signé.
+
+| Appareil | Format | État des essais |
+|---|---|---|
+| Windows 10 et 11 x64 | EXE | Lecteur et installation testés sous Wine. Vérification sur Windows requise. |
+| LG webOS | IPK | Interface du paquet testée dans Chromium. Téléviseur LG à valider. |
+| Android TV et Google TV | APK | Android TV 8.1 testé en émulation. Google TV à confirmer. |
+| Fire TV Stick | APK Android commun | Fire OS à vérifier sur appareil. Aucun canal Fire TV ouvert. |
+
+Le téléchargement de StreamLine ne fournit ni abonnement, ni chaîne, ni playlist. Utilisez uniquement des sources dont vous détenez les droits d’accès.
+
+## En images
+
+| Windows · Connexion | LG webOS · Catégories |
+|:----:|:----:|
+| ![Écran de connexion Windows](assets/windows.png) | ![Sélecteur de catégories LG](assets/webos.png) |
+
+<p align="center"><img src="assets/android-tv.png" alt="Aperçu d’une chaîne de test sur Android TV" width="84%"></p>
+
+Captures réelles des interfaces Windows 2.6.1, LG 2.6.0 en navigateur et Android TV 1.0.0 sur émulateur. Les images du catalogue et les chaînes de contrôle illustrent les essais. Aucun contenu n’est fourni avec le lecteur.
+
+## Premiers pas
+
+1. Consultez le [guide d’installation](docs/installation.md) et vérifiez l’empreinte du paquet.
+2. Saisissez votre serveur, votre nom d’utilisateur et votre mot de passe Xtream Codes. Préférez une adresse HTTPS. Sur un appareil partagé, désactivez la mémorisation.
+3. Sur TV, utilisez les flèches, OK et Retour. Sur PC, utilisez la souris ou le clavier. Ctrl + K ouvre la recherche et Échap ferme le panneau actif.
+
+## Questions fréquentes
+
+**Comment obtenir une mise à jour ?**
+Dans Paramètres, ouvrez **Mises à jour**. La vérification est également automatique. Sélectionnez **Plus tard** pour reporter la notification. Les anciens clients antérieurs à ce mécanisme nécessitent une première installation manuelle.
+
+**Comment régler le son ?**
+Sur PC, utilisez le curseur du lecteur ou son bouton muet. Sur téléviseur, utilisez la télécommande. L’aperçu du direct reste muet jusqu’à l’ouverture du lecteur.
+
+**Pourquoi une piste ou un programme manque-t-il ?**
+Les données de guide et les pistes varient selon le flux. Le décodeur doit prendre en charge le format. Un flux disponible sur PC peut avoir un comportement différent sur une TV.
+
+**Mes favoris seront-ils conservés ?**
+Installez la nouvelle version par-dessus l’ancienne, avec le même compte système. Évitez de supprimer les données de l’application. Les favoris ne sont pas synchronisés entre appareils.
+
+## Assistance
+
+[Signaler un problème](https://github.com/StreamLineTV-cpu/Streamline/issues/new/choose) en indiquant le modèle, le système, la version de StreamLine et les étapes pour reproduire le défaut. **Ne joignez ni identifiants, ni URL de serveur ou de flux, ni fichier de playlist.** Pour une faille, consultez la [politique de sécurité](SECURITY.md).

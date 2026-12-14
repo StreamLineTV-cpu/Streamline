@@ -1,0 +1,16 @@
+.env*
+*.key
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.pem
+*.apk
+*.exe
+*.ipk
+*.m3u*
+*.zip
+*.log
+*.draft.json
+node_modules/
+.DS_Store

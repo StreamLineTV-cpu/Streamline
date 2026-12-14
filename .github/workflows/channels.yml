@@ -1,0 +1,44 @@
+name: Vérifier les canaux de distribution
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          ref: ${{ github.event.pull_request.base.sha || github.sha }}
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+          path: candidate
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - name: Comparer chaque manifeste signé aux fichiers réellement publiés
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          for target in windows webos android-tv fire-tv; do
+            file="candidate/releases/stable/$target.json"
+            if [[ ! -f "$file" ]]; then test ! -f "releases/stable/$target.json"; continue; fi
+            version="$(jq -er '.payload | fromjson | .version' "$file")"
+            [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]]
+            family=${target/fire-tv/android-tv}
+            tag="$family-v$version"
+            [[ "$(gh release view "$tag" --json isDraft,isPrerelease --jq '.isDraft or .isPrerelease')" == false ]]
+            gh release download "$tag" -D "$RUNNER_TEMP/$target"
+            if [[ "$target" == fire-tv ]]; then
+              cp "$file" "$RUNNER_TEMP/$target/fire-tv.json"
+              node .github/scripts/verify.cjs "$RUNNER_TEMP/$target" "$tag" fire-tv
+            else
+              cmp "$file" "$RUNNER_TEMP/$target/$target.json"
+              node .github/scripts/verify.cjs "$RUNNER_TEMP/$target" "$tag"
+            fi
+          done
