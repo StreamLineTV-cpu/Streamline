@@ -8,14 +8,16 @@ Les favoris, l’historique et les réglages restent sur votre appareil. Vous po
 
 ## Téléchargements
 
-**Aucune version stable n’a encore été publiée sur ce canal.** Les programmes validés seront disponibles dans [GitHub Releases](https://github.com/StreamLineTV-cpu/Streamline/releases). Chaque publication regroupe un seul installateur, ses notes, son empreinte SHA-256 et son manifeste signé.
+Retrouvez les [versions publiées](https://github.com/StreamLineTV-cpu/Streamline/releases), avec un installateur, ses notes, son empreinte SHA-256 et un manifeste signé pour chaque appareil.
 
-| Appareil | Format | État des essais |
+| Appareil | Téléchargement | Mise à jour |
 |---|---|---|
-| Windows 10 et 11 x64 | EXE | Lecteur et installation testés sous Wine. Vérification sur Windows requise. |
-| LG webOS | IPK | Interface du paquet testée dans Chromium. Téléviseur LG à valider. |
-| Android TV et Google TV | APK | Android TV 8.1 testé en émulation. Google TV à confirmer. |
-| Fire TV Stick | APK Android commun | Fire OS à vérifier sur appareil. Aucun canal Fire TV ouvert. |
+| Android TV et Google TV | [APK 1.1.0](https://github.com/StreamLineTV-cpu/Streamline/releases/download/android-tv-v1.1.0/StreamLine-TV-1.1.0.apk) | Téléchargement dans StreamLine, confirmation dans Android |
+| Windows 10 et 11 x64 | [EXE 2.7.0](https://github.com/StreamLineTV-cpu/Streamline/releases/download/windows-v2.7.0/StreamLine-Setup-2.7.0-x64.exe) | Téléchargement dans StreamLine, puis assistant Windows |
+| LG webOS | [IPK 2.7.0](https://github.com/StreamLineTV-cpu/Streamline/releases/download/webos-v2.7.0/com.streamline.tv_2.7.0_all.ipk) | Alerte sur le téléviseur, installation depuis un ordinateur |
+| Fire TV Stick | En évaluation | Canal fermé en attendant les essais sur appareil |
+
+Le propriétaire du projet confirme avoir testé Windows 2.7.0, LG webOS 2.7.0 et Android TV / Google TV 1.1.0 sur matériel.
 
 Le téléchargement de StreamLine ne fournit ni abonnement, ni chaîne, ni playlist. Utilisez uniquement des sources dont vous détenez les droits d’accès.
 

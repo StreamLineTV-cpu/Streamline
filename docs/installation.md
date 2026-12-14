@@ -18,7 +18,7 @@ Sous Linux, dans le dossier contenant le paquet et son empreinte, utilisez `sha2
 2. Choisissez le raccourci Bureau si souhaité. L’application s’installe pour l’utilisateur courant.
 3. Les nouvelles versions compatibles peuvent ensuite être téléchargées dans Paramètres → Mises à jour. Sélectionnez **Installer** après vérification. Si l’assistant est annulé, rouvrez la version installée.
 
-La signature du manifeste ne remplace pas Authenticode. Les candidats actuels n’ont pas de certificat d’éditeur Windows. Ne désactivez aucune protection Windows.
+La signature du manifeste ne remplace pas Authenticode. Les installateurs actuels n’ont pas de certificat d’éditeur Windows. Ne désactivez aucune protection Windows.
 
 ## LG webOS
 
@@ -34,7 +34,7 @@ L’APK de production cible Android TV à partir de l’API 23. Le certificat du
 
 1. Transférez l’APK vérifié sur l’appareil et ouvrez-le avec son installateur système. Le système peut demander une autorisation pour cette source.
 2. Confirmez l’installation avec la télécommande. Sur un appareil de développement déjà associé, `adb install -r nom-du-fichier.apk` conserve les données.
-3. Les mises à jour directes requièrent une autorisation et une confirmation du système. En cas de refus, l’ancienne application reste installée.
+3. À partir de la version 1.1.0, ouvrez **Paramètres → Mises à jour** puis choisissez **Mettre à jour** ou **Télécharger la mise à jour**, puis **Installer**. Si Android le demande, autorisez StreamLine à installer des applications depuis cette source. Revenez dans l’application et sélectionnez de nouveau **Installer**. Confirmez la mise à jour dans la fenêtre Android. En cas de refus, l’ancienne application reste installée.
 
 ## Fire TV Stick
 

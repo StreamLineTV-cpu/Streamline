@@ -1,6 +1,6 @@
 # Historique
 
-Ces notes décrivent des candidats en cours de validation. La date de diffusion et les empreintes des fichiers approuvés figureront dans chaque [publication](https://github.com/StreamLineTV-cpu/Streamline/releases).
+La date de diffusion et les empreintes des fichiers approuvés figurent dans chaque [publication](https://github.com/StreamLineTV-cpu/Streamline/releases).
 
 ## Windows 2.7.0
 
