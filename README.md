@@ -12,9 +12,9 @@ Retrouvez les [versions publiées](https://github.com/StreamLineTV-cpu/Streamlin
 
 | Appareil | Téléchargement | Mise à jour |
 |---|---|---|
-| Android TV et Google TV | [APK 1.1.1](https://github.com/StreamLineTV-cpu/Streamline/releases/download/android-tv-v1.1.1/StreamLine-TV-1.1.1.apk) | Téléchargement dans StreamLine, confirmation dans Android |
-| Windows 10 et 11 x64 | [EXE 2.7.1](https://github.com/StreamLineTV-cpu/Streamline/releases/download/windows-v2.7.1/StreamLine-Setup-2.7.1-x64.exe) | Téléchargement dans StreamLine, puis assistant Windows |
-| LG webOS | [IPK 2.7.1](https://github.com/StreamLineTV-cpu/Streamline/releases/download/webos-v2.7.1/com.streamline.tv_2.7.1_all.ipk) | Alerte sur le téléviseur, installation depuis un ordinateur |
+| Android TV et Google TV | [APK 1.1.2](https://github.com/StreamLineTV-cpu/Streamline/releases/download/android-tv-v1.1.2/StreamLine-TV-1.1.2.apk) | Téléchargement dans StreamLine, confirmation dans Android |
+| Windows 10 et 11 x64 | [EXE 2.7.2](https://github.com/StreamLineTV-cpu/Streamline/releases/download/windows-v2.7.2/StreamLine-Setup-2.7.2-x64.exe) | Téléchargement dans StreamLine, puis assistant Windows |
+| LG webOS | [IPK 2.7.2](https://github.com/StreamLineTV-cpu/Streamline/releases/download/webos-v2.7.2/com.streamline.tv_2.7.2_all.ipk) | Alerte sur le téléviseur, installation depuis un ordinateur |
 | Fire TV Stick | En évaluation | Canal fermé en attendant les essais sur appareil |
 
 Le propriétaire du projet confirme avoir testé Windows 2.7.0, LG webOS 2.7.0 et Android TV / Google TV 1.1.0 sur matériel. Les nouvelles révisions ont passé les contrôles logiciels. Leur validation sur matériel reste à confirmer.
@@ -40,6 +40,10 @@ Captures réelles des interfaces Windows 2.6.1, LG 2.6.0 en navigateur et Androi
 ## Trouver un titre
 
 Saisissez au moins deux caractères. Jusqu’à cinq films ou séries de votre catalogue apparaissent avec leur affiche si disponible. Choisissez un titre avec ↓ puis OK ou Entrée, ou cliquez sur sa ligne. Vous pouvez aussi lancer la recherche complète. Les suggestions sont calculées sur l’appareil.
+
+## Passer à l’épisode suivant
+
+À la fin d’un épisode, StreamLine propose le suivant pendant 30 secondes, y compris au changement de saison. Appuyez sur **OK** ou **Entrée** pour le lancer immédiatement, ou sur **Retour** ou **Échap** pour annuler. Sans intervention, la lecture démarre à la fin du décompte. Chaque profil peut désactiver cette fonction dans **Paramètres → Enchaînement automatique des épisodes**.
 
 ## Questions fréquentes
 

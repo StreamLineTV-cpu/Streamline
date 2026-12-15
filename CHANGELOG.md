@@ -2,6 +2,12 @@
 
 La date de diffusion et les empreintes des fichiers approuvés figurent dans chaque [publication](https://github.com/StreamLineTV-cpu/Streamline/releases).
 
+## Android TV et Google TV 1.1.2 · Windows et LG webOS 2.7.2
+
+- StreamLine lance l’épisode suivant après un décompte de 30 secondes. Vous pouvez démarrer la lecture immédiatement ou annuler.
+- Le passage à la saison suivante est automatique si l’ordre des épisodes est connu. Chaque épisode conserve sa propre progression.
+- L’option est activée par défaut et peut être désactivée pour chaque profil dans les paramètres.
+
 ## Android TV et Google TV 1.1.1 · Windows et LG webOS 2.7.1
 
 - Dès deux caractères, la recherche propose jusqu’à cinq titres présents dans les films et séries de la bibliothèque. Majuscules, accents et recherches en plusieurs mots sont pris en charge.
