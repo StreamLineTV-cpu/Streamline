@@ -19,6 +19,10 @@ async function main(){
  const name=protocol.filename(family,version);
  if(!mode)assert.deepEqual(fs.readdirSync(dir).sort(),[name,name+'.sha256',target+'.json'].sort());
  const content=fs.readFileSync(path.join(dir,name));
+ if(family==='windows' && m.build>20700) {
+   const pub=crypto.createPublicKey({key:Buffer.from(key,'base64'),type:'spki',format:'der'});
+   assert.ok(crypto.verify('sha256',content,pub,Buffer.from(m.binarySignature,'base64')));
+ }
  assert.equal(content.length,m.bytes);
  assert.equal(crypto.createHash('sha256').update(content).digest('hex'),m.sha256);
  assert.equal(fs.readFileSync(path.join(dir,name+'.sha256'),'utf8').trim(),m.sha256+'  '+name);

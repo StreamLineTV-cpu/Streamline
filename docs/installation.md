@@ -39,3 +39,9 @@ L’APK de production cible Android TV à partir de l’API 23. Le certificat du
 ## Fire TV Stick
 
 Compatibilité en évaluation. Fire OS 5 est sous le niveau minimal du paquet. Fire OS 6, 7 et 8 nécessitent chacun un essai du lanceur, du décodage et de l’installateur. Les appareils utilisant Vega OS ne peuvent pas exécuter cet APK Android. Aucun second APK n’est proposé. Sur un appareil Fire OS de test associé à ADB, la procédure de mise à niveau reste `adb install -r nom-du-fichier.apk`. Les menus et autorisations Amazon diffèrent de ceux de Google TV.
+
+## Fréquence et confidentialité
+
+StreamLine cherche une version stable environ cinq secondes après son ouverture, puis toutes les douze heures tant que l’application est active. **Plus tard** reporte de 24 heures le rappel de cette version. Vous pouvez vérifier manuellement dans **Paramètres → Mises à jour**. Un problème de réseau ne bloque pas la lecture. L’application interroge GitHub sans envoyer vos identifiants Xtream, vos recherches ou votre bibliothèque.
+
+Les versions antérieures à Android TV 1.1.0, Windows 2.7.0 et LG 2.7.0 ont besoin d’une première installation manuelle. L’APK et l’EXE se téléchargent ensuite sur demande. Gardez le même profil. En cas d’interruption, relancez la recherche et le téléchargement. Sur LG, la TV affiche les instructions et le SHA-256. Seule la mise à jour d’une version distribuée par la boutique LG peut suivre le circuit de cette boutique.
