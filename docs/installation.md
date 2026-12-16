@@ -63,11 +63,13 @@ Sur un appareil de développement déjà associé, `adb install -r nom-du-fichie
 
 ## Windows 10 et 11 x64
 
-[Publication Windows 2.7.2](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/windows-v2.7.2)
+[Publication Windows 2.8.2](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/windows-manual-v2.8.2)
+
+**La version 2.8.2 s’installe manuellement.** Téléchargez l’[EXE Windows x64](../README.md#téléchargements) et vérifiez son empreinte. Le canal de mise à jour intégré reste sur la [version 2.7.2](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/windows-v2.7.2).
 
 1. Fermez StreamLine et ouvrez le fichier **EXE** vérifié depuis votre compte habituel.
 2. Suivez l’assistant et choisissez si vous souhaitez un raccourci sur le Bureau. L’application s’installe pour l’utilisateur courant.
-3. Pour les mises à jour intégrées, ouvrez **Paramètres → Mises à jour** et choisissez **Installer** après vérification. Si vous annulez, rouvrez la version installée.
+3. Pour les versions proposées par le canal intégré, ouvrez **Paramètres → Mises à jour** et choisissez **Installer** après vérification. Si vous annulez, rouvrez la version installée.
 
 Les installateurs actuels n’ont pas de certificat d’éditeur Authenticode. La signature du manifeste de mise à jour ne remplace pas ce certificat. **Ne désactivez aucune protection Windows.**
 
@@ -86,6 +88,15 @@ L’installation de l’**IPK** se fait en mode développeur, hors du LG Content
 **La version 2.8.4 s’installe manuellement.** La TV ne vous proposera pas cette version. Le canal de mise à jour signé reste sur la [version 2.7.2](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/webos-v2.7.2).
 
 ## Mises à jour
+
+**L’application ne propose pas encore la dernière version de GitHub ?** StreamLine vérifie uniquement les versions du canal signé. Les [derniers téléchargements](../README.md#téléchargements) peuvent être disponibles avant leur annonce dans l’application.
+
+| Plateforme | Version du canal intégré | Installation manuelle |
+| --- | --- | --- |
+| Windows x64 | [2.7.2](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/windows-v2.7.2) | [2.8.2](#windows-10-et-11-x64) |
+| Android TV et Google TV | [1.1.2](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/android-tv-v1.1.2) | [1.2.2](#android-tv-et-google-tv) |
+| LG webOS | [2.7.2](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/webos-v2.7.2) · Instructions sur la TV | [2.8.4](#lg-webos) |
+| Téléphone et tablette Android | Mise à jour manuelle uniquement | [1.0.2](#téléphones-et-tablettes-android) |
 
 **Sur téléphone et tablette Android**, récupérez le dernier [APK mobile](../README.md#téléchargements) et installez-le par-dessus la version officielle. La vérification périodique décrite ci-dessous ne concerne pas cette édition.
 

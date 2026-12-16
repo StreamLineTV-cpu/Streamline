@@ -23,14 +23,16 @@ Sur Android, choisissez **APK mobile** pour l’écran tactile ou **APK TV** pou
 | --- | --- |
 | [Téléphone ou tablette Android](docs/installation.md#téléphones-et-tablettes-android) | **[APK mobile 1.0.2][mobile]** · [SHA‑256][mobile-sha] |
 | [Android TV ou Google TV](docs/installation.md#android-tv-et-google-tv) | **[APK TV 1.2.2][tv]** · [SHA‑256][tv-sha] |
-| [Windows 10 ou 11 x64](docs/installation.md#windows-10-et-11-x64) | **[EXE 2.7.2][win]** · [SHA‑256][win-sha] |
+| [Windows 10 ou 11 x64](docs/installation.md#windows-10-et-11-x64) | **[EXE 2.8.2][win]** · [SHA‑256][win-sha] |
 | [Téléviseur LG webOS](docs/installation.md#lg-webos) | **[IPK 2.8.4][lg]** · [SHA‑256][lg-sha] |
 
 **Avant l’installation**, [vérifiez l’empreinte SHA-256 du fichier](docs/installation.md#contrôle-du-fichier). En cas de différence, ne l’installez pas.
 
-Sur **Android TV et Google TV**, installez la [version 1.2.2](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/android-tv-manual-v1.2.2) manuellement, par-dessus votre version officielle. L’application ne signale pas cette version.
+**Ces quatre versions s’installent manuellement.** Sur Android et Windows, installez le fichier par-dessus votre version officielle. Sur LG, activez le mode développeur de la TV et installez l’IPK depuis un ordinateur.
 
-Sur **LG**, la [version 2.8.4](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/webos-manual-v2.8.4) s’installe manuellement depuis un ordinateur. Activez le mode développeur sur la TV. Sur **Windows**, l’installateur n’a pas de certificat d’éditeur Authenticode. Gardez les protections du système activées. **Fire TV** est encore en cours d’évaluation.
+La [recherche automatique des mises à jour](docs/installation.md#mises-à-jour) concerne les versions du canal signé. Les versions du tableau peuvent donc être plus récentes que celles proposées dans l’application.
+
+L’installateur Windows n’a pas de certificat d’éditeur Authenticode. Gardez les protections du système activées. **Fire TV** est encore en cours d’évaluation.
 
 [Guide d’installation et de mise à jour](docs/installation.md) · [Toutes les versions publiées](https://github.com/StreamLineTV-cpu/Streamline/releases)
 
@@ -49,7 +51,7 @@ Sur un appareil partagé, désactivez la mémorisation des identifiants. Vos fav
 
 - **Direct et guide TV** — Parcourez les catégories, retrouvez vos chaînes favorites et consultez les programmes disponibles.
 - **Films et séries** — Reprenez un titre depuis **Continuer à regarder**. Vous pouvez l’en retirer sans effacer votre position de lecture.
-- **Catégories sur Android et LG** — Choisissez une catégorie à gauche pour parcourir les affiches à droite. Les ajouts récents apparaissent en premier si le catalogue fournit les dates ou une catégorie dédiée.
+- **Catégories sur Android, LG et Windows** — Choisissez une catégorie à gauche pour parcourir les affiches à droite. Les ajouts récents apparaissent en premier si le catalogue fournit les dates ou une catégorie dédiée.
 - **Lecture tactile** — Sur téléphone, le plein écran passe en paysage. Revenez au lecteur intégré sans perdre votre position.
 - **Recherche sur TV et PC** — Dès deux caractères, jusqu’à cinq films ou séries de votre catalogue apparaissent. La recherche complète reste accessible.
 - **Épisode suivant sur TV et PC** — Un décompte de 30 secondes vous laisse le temps de continuer ou d’annuler. Si l’ordre des épisodes est connu, la lecture peut passer à la saison suivante.
@@ -93,7 +95,7 @@ Conservez le même profil et installez la nouvelle version par-dessus l’ancien
 
 - **Téléphone et tablette Android** — Téléchargez manuellement le dernier [APK mobile](#téléchargements).
 - **Android TV et Google TV** — [Téléchargez l’APK TV 1.2.2][tv] et ouvrez-le sur votre appareil. Confirmez la mise à jour dans Android.
-- **Windows** — Téléchargez la mise à jour depuis les paramètres et suivez l’assistant.
+- **Windows** — Pour la version 2.8.2, [téléchargez l’EXE][win], fermez StreamLine et suivez l’assistant avec votre compte Windows habituel.
 - **LG webOS** — La TV ne signale pas la version 2.8.4. [Téléchargez l’IPK][lg] et installez-le depuis votre ordinateur.
 
 Pour les anciennes versions, consultez les [seuils de mise à jour manuelle](docs/installation.md#mises-à-jour).
@@ -128,7 +130,7 @@ Ouvrez la chaîne en plein écran pour vérifier le son. Sur TV, réglez le volu
 [mobile-sha]: https://raw.githubusercontent.com/StreamLineTV-cpu/Streamline/refs/tags/android-mobile-v1.0.2/StreamLine-Mobile-1.0.2.apk.sha256
 [tv]: https://raw.githubusercontent.com/StreamLineTV-cpu/Streamline/refs/tags/android-tv-manual-v1.2.2/StreamLine-TV-1.2.2.apk
 [tv-sha]: https://raw.githubusercontent.com/StreamLineTV-cpu/Streamline/refs/tags/android-tv-manual-v1.2.2/StreamLine-TV-1.2.2.apk.sha256
-[win]: https://github.com/StreamLineTV-cpu/Streamline/releases/download/windows-v2.7.2/StreamLine-Setup-2.7.2-x64.exe
-[win-sha]: https://github.com/StreamLineTV-cpu/Streamline/releases/download/windows-v2.7.2/StreamLine-Setup-2.7.2-x64.exe.sha256
+[win]: https://github.com/StreamLineTV-cpu/Streamline/releases/download/windows-manual-v2.8.2/StreamLine-Setup-2.8.2-x64.exe
+[win-sha]: https://github.com/StreamLineTV-cpu/Streamline/releases/download/windows-manual-v2.8.2/StreamLine-Setup-2.8.2-x64.exe.sha256
 [lg]: https://raw.githubusercontent.com/StreamLineTV-cpu/Streamline/refs/tags/webos-manual-v2.8.4/com.streamline.tv_2.8.4_all.ipk
 [lg-sha]: https://raw.githubusercontent.com/StreamLineTV-cpu/Streamline/refs/tags/webos-manual-v2.8.4/com.streamline.tv_2.8.4_all.ipk.sha256
