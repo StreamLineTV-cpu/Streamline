@@ -2,6 +2,15 @@
 
 Retrouvez les [téléchargements par appareil](README.md#téléchargements) et les [publications avec leurs dates et empreintes SHA-256](https://github.com/StreamLineTV-cpu/Streamline/releases).
 
+## Android mobile 1.0.2, Android TV et Google TV 1.2.2, LG webOS 2.8.4
+
+- Films et séries affichent les catégories à gauche et les affiches à droite. Sur un petit écran tactile, la liste peut se replier.
+- Les ajouts récents apparaissent en premier lorsque le fournisseur donne les informations nécessaires. Les catégories qui indiquent une meilleure définition passent en tête de la liste du fournisseur.
+- La catégorie « DE PRIME 4K » est masquée uniquement dans les séries. Ses titres restent accessibles dans le catalogue et la recherche.
+- Sur LG, l’accueil attend la préparation des trois catalogues et des catégories. En cas d’échec, un message permet de réessayer.
+
+[Mobile et tablette](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/android-mobile-v1.0.2) · [Android TV et Google TV](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/android-tv-manual-v1.2.2) · [LG webOS](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/webos-manual-v2.8.4)
+
 ## Android TV et Google TV 1.2.1 · Installation manuelle
 
 - Connexion avec le nom d’utilisateur et le mot de passe, sans adresse de serveur à saisir.

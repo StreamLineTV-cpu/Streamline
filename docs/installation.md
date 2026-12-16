@@ -32,7 +32,7 @@ sha256sum "nom-du-fichier"
 
 ## Téléphones et tablettes Android
 
-[Publication mobile 1.0.1](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/android-mobile-v1.0.1) · Android 6 ou supérieur. Certains flux avec redirection vidéo nécessitent Android 7 ou supérieur.
+[Publication mobile 1.0.2](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/android-mobile-v1.0.2) · Android 6 ou supérieur. Certains flux avec redirection vidéo nécessitent Android 7 ou supérieur.
 
 1. Choisissez **APK mobile**, le même fichier pour téléphone et tablette. Le lien figure dans le texte de la publication, au-dessus des archives de code source.
 2. Après vérification, ouvrez le fichier APK sur l’appareil. Si Android demande une autorisation, accordez-la uniquement à la source choisie pour l’installation. Vous pouvez la retirer ensuite.
@@ -42,11 +42,11 @@ Si vous utilisiez la version de test, la version officielle s’installe sépar�
 
 ## Android TV et Google TV
 
-[Publication TV 1.2.1](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/android-tv-manual-v1.2.1) · Android TV 6 ou supérieur (API 23).
+[Publication TV 1.2.2](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/android-tv-manual-v1.2.2) · Android TV 6 ou supérieur (API 23).
 
-**La 1.2.1 s’installe manuellement.** Si vous avez déjà la 1.1.2 officielle, gardez-la installée. Les deux versions utilisent le même identifiant et le même certificat Android. Le canal de mise à jour intégré reste sur la [version 1.1.2](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/android-tv-v1.1.2).
+**La 1.2.2 s’installe manuellement.** Si vous avez déjà la 1.1.2 ou la 1.2.1 officielle, installez la mise à jour par-dessus cette version. Le canal de mise à jour intégré reste sur la [version 1.1.2](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/android-tv-v1.1.2).
 
-1. Téléchargez l’[APK TV 1.2.1](../README.md#téléchargements). Transférez le fichier vérifié sur l’appareil et ouvrez-le avec l’installateur Android.
+1. Téléchargez l’[APK TV 1.2.2](../README.md#téléchargements). Transférez le fichier vérifié sur l’appareil et ouvrez-le avec l’installateur Android.
 2. Si Android le demande, autorisez l’installation pour cette source uniquement. Confirmez avec la télécommande.
 3. Ouvrez StreamLine. Si l’écran de connexion apparaît, saisissez votre nom d’utilisateur et votre mot de passe.
 
@@ -73,7 +73,7 @@ Les installateurs actuels n’ont pas de certificat d’éditeur Authenticode. L
 
 ## LG webOS
 
-[Publication LG 2.8.1](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/webos-manual-v2.8.1) · Prévoyez un ordinateur sur le même réseau que la TV.
+[Publication LG 2.8.4](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/webos-manual-v2.8.4) · Prévoyez un ordinateur sur le même réseau que la TV.
 
 L’installation de l’**IPK** se fait en mode développeur, hors du LG Content Store. **Gardez la session Developer Mode active.** Vérifiez sa durée auprès de LG. Son expiration peut entraîner la suppression des applications installées de cette manière.
 
@@ -81,7 +81,9 @@ L’installation de l’**IPK** se fait en mode développeur, hors du LG Content
 2. Sélectionnez le téléviseur, puis **Install Application** et choisissez le fichier IPK vérifié.
 3. Rouvrez StreamLine et saisissez votre nom d’utilisateur et votre mot de passe si nécessaire.
 
-**La version 2.8.1 s’installe manuellement.** La TV ne vous proposera pas cette version. Le canal de mise à jour signé reste sur la [version 2.7.2](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/webos-v2.7.2).
+À l’ouverture, attendez que le direct, les films, les séries et leurs catégories soient prêts. Si le chargement échoue, vérifiez votre connexion et choisissez **Réessayer**.
+
+**La version 2.8.4 s’installe manuellement.** La TV ne vous proposera pas cette version. Le canal de mise à jour signé reste sur la [version 2.7.2](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/webos-v2.7.2).
 
 ## Mises à jour
 
@@ -96,6 +98,8 @@ L’installation de l’**IPK** se fait en mode développeur, hors du LG Content
 Les trois canaux utilisent des manifestes signés. La vérification sur GitHub n’envoie ni vos identifiants Xtream, ni vos recherches, ni votre bibliothèque. Aucune mise à jour ne nécessite votre mot de passe IPTV.
 
 ### Versions testées sur appareil
+
+Les mises à jour Android mobile 1.0.1 vers 1.0.2 et TV 1.2.1 vers 1.2.2 ont été contrôlées sur émulateur. La navigation LG 2.8.4 et le démarrage ont été vérifiés sous Chromium avec un catalogue de test. Les essais de ces trois versions sur appareils physiques restent à confirmer.
 
 Le projet a confirmé des essais sur matériel pour Windows 2.7.0, LG webOS 2.7.0 et Android TV / Google TV 1.1.0. Les publications Windows et LG 2.7.2 et Android TV 1.1.2 indiquent que les contrôles logiciels ont réussi et que les essais sur matériel de ces révisions restent à confirmer.
 
