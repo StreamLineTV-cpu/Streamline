@@ -2,6 +2,14 @@
 
 Retrouvez les [téléchargements par appareil](README.md#téléchargements) et les [publications avec leurs dates et empreintes SHA-256](https://github.com/StreamLineTV-cpu/Streamline/releases).
 
+## LG webOS 2.8.1 · Installation manuelle
+
+- L’écran de connexion demande uniquement le nom d’utilisateur et le mot de passe.
+- Quand une chaîne est déjà ouverte dans l’aperçu, le lecteur peut la reprendre en plein écran sans recharger le flux.
+- Après une erreur de lecture ou un blocage, vous pouvez relancer le flux sans fermer l’application.
+- Pour les films et séries, la sélection des sous-titres dépend des pistes disponibles et des formats pris en charge par la TV.
+- [Téléchargement de l’IPK et résultats des essais](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/webos-manual-v2.8.1) · [Guide d’installation](docs/installation.md#lg-webos). Cette version ne déclenche pas de notification sur le téléviseur.
+
 ## Téléphones et tablettes Android 1.0.1
 
 - Un même APK pour téléphone et tablette, avec une interface tactile adaptée à la taille de l’écran.

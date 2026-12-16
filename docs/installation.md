@@ -69,13 +69,15 @@ Les installateurs actuels n’ont pas de certificat d’éditeur Authenticode. L
 
 ## LG webOS
 
-[Publication LG 2.7.2](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/webos-v2.7.2) · Prévoyez un ordinateur sur le même réseau que la TV.
+[Publication LG 2.8.1](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/webos-manual-v2.8.1) · Prévoyez un ordinateur sur le même réseau que la TV.
 
 L’installation de l’**IPK** se fait en mode développeur, hors du LG Content Store. **Gardez la session Developer Mode active.** Vérifiez sa durée auprès de LG. Son expiration peut entraîner la suppression des applications installées de cette manière.
 
 1. Associez la TV à webOS Studio sur votre ordinateur.
 2. Sélectionnez le téléviseur, puis **Install Application** et choisissez le fichier IPK vérifié.
-3. Rouvrez StreamLine. Lors d’une mise à jour, la TV affiche les instructions et l’empreinte SHA-256. Répétez l’installation depuis l’ordinateur.
+3. Rouvrez StreamLine et saisissez votre nom d’utilisateur et votre mot de passe si nécessaire.
+
+**La version 2.8.1 s’installe manuellement.** La TV ne vous proposera pas cette version. Le canal de mise à jour signé reste sur la [version 2.7.2](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/webos-v2.7.2).
 
 ## Mises à jour
 
@@ -85,13 +87,15 @@ L’installation de l’**IPK** se fait en mode développeur, hors du LG Content
 
 - StreamLine recherche une version stable environ cinq secondes après l’ouverture, puis toutes les douze heures tant que l’application est active. Vous pouvez aussi ouvrir **Paramètres → Mises à jour**.
 - **Plus tard** reporte de 24 heures le rappel de cette version. Après une interruption, relancez la recherche et le téléchargement.
-- Sur TV Android et Windows, le fichier se télécharge à votre demande. Sur LG, la TV indique comment installer la mise à jour depuis votre ordinateur.
+- Sur TV Android et Windows, le fichier se télécharge à votre demande. Sur LG, la TV affiche les instructions pour les versions annoncées sur le canal signé.
 
 Les trois canaux utilisent des manifestes signés. La vérification sur GitHub n’envoie ni vos identifiants Xtream, ni vos recherches, ni votre bibliothèque. Aucune mise à jour ne nécessite votre mot de passe IPTV.
 
 ### Versions testées sur appareil
 
 Le projet a confirmé des essais sur matériel pour Windows 2.7.0, LG webOS 2.7.0 et Android TV / Google TV 1.1.0. Les publications Windows et LG 2.7.2 et Android TV 1.1.2 indiquent que les contrôles logiciels ont réussi et que les essais sur matériel de ces révisions restent à confirmer.
+
+Pour LG webOS 2.8.1, les essais de lecture ont été réalisés sous Chromium avec des flux de test. La validation sur téléviseur LG reste à confirmer.
 
 ## Fire TV Stick
 
