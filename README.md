@@ -21,16 +21,18 @@ Sur Android, choisissez **APK mobile** pour l’écran tactile ou **APK TV** pou
 
 | Guide par appareil | Télécharger |
 | --- | --- |
-| [Téléphone ou tablette Android](docs/installation.md#téléphones-et-tablettes-android) | **[APK mobile 1.0.2][mobile]** · [SHA‑256][mobile-sha] |
+| [Téléphone ou tablette Android](docs/installation.md#téléphones-et-tablettes-android) | **[APK mobile 1.0.3][mobile]** · [SHA‑256][mobile-sha] |
 | [Android TV ou Google TV](docs/installation.md#android-tv-et-google-tv) | **[APK TV 1.2.2][tv]** · [SHA‑256][tv-sha] |
-| [Windows 10 ou 11 x64](docs/installation.md#windows-10-et-11-x64) | **[EXE 2.8.2][win]** · [SHA‑256][win-sha] |
-| [Téléviseur LG webOS](docs/installation.md#lg-webos) | **[IPK 2.8.4][lg]** · [SHA‑256][lg-sha] |
+| [Windows 10 ou 11 x64](docs/installation.md#windows-10-et-11-x64) | **[EXE 2.8.3][win]** · [SHA‑256][win-sha] |
+| [Téléviseur LG webOS](docs/installation.md#lg-webos) | **[IPK 2.8.5][lg]** · [SHA‑256][lg-sha] |
 
 **Avant l’installation**, [vérifiez l’empreinte SHA-256 du fichier](docs/installation.md#contrôle-du-fichier). En cas de différence, ne l’installez pas.
 
 **StreamLine est déjà installé sur Android TV, Google TV ou Windows ?** Ouvrez **Paramètres → Mises à jour** pour télécharger la nouvelle version depuis l’application, puis confirmez l’installation. Si vous avez déjà la version du tableau, vous êtes à jour.
 
-Sur **LG webOS**, la TV vous avertit et affiche les instructions. Installez l’IPK depuis un ordinateur en mode développeur. Sur **téléphone et tablette Android**, téléchargez l’APK mobile ci-dessus. [Vérifier si votre version reçoit les mises à jour](docs/installation.md#mises-à-jour).
+Sur **LG webOS**, la TV vous avertit et affiche les instructions. Installez l’IPK depuis un ordinateur en mode développeur.
+
+Sur **téléphone et tablette Android**, installez la 1.0.3 par-dessus la version officielle sans la désinstaller. Vous pourrez ensuite utiliser **Mon espace → Mises à jour**. [Vérifier si votre version reçoit les mises à jour](docs/installation.md#mises-à-jour).
 
 L’installateur Windows n’a pas de certificat d’éditeur Authenticode. Gardez les protections du système activées. **Fire TV** est encore en cours d’évaluation.
 
@@ -41,7 +43,7 @@ L’installateur Windows n’a pas de certificat d’éditeur Authenticode. Gard
 StreamLine est un lecteur IPTV fourni **sans abonnement, chaîne ni playlist**. Utilisez uniquement des sources auxquelles vous êtes autorisé à accéder.
 
 - **Téléphone et tablette Android** — Saisissez votre identifiant et votre mot de passe. StreamLine sélectionne automatiquement le serveur.
-- **LG webOS 2.8.4** — L’écran de connexion demande votre nom d’utilisateur et votre mot de passe.
+- **LG webOS 2.8.5** — L’écran de connexion demande votre nom d’utilisateur et votre mot de passe.
 - **Android TV et Google TV 1.2.2** — Saisissez votre nom d’utilisateur et votre mot de passe. L’écran ne demande pas d’adresse de serveur.
 - **Windows** — Préparez aussi l’adresse du serveur fournie avec votre abonnement. Si l’application la demande, privilégiez l’adresse HTTPS de votre fournisseur.
 
@@ -93,10 +95,10 @@ Ces captures montrent des versions antérieures. L’interface de votre version 
 
 Conservez le même profil et installez la nouvelle version par-dessus l’ancienne, sans effacer les données. Les favoris ne se synchronisent pas entre appareils.
 
-- **Téléphone et tablette Android** — Téléchargez manuellement le dernier [APK mobile](#téléchargements).
+- **Téléphone et tablette Android** — À partir de la version 1.0.3, ouvrez **Mon espace → Mises à jour** ou **Mises à jour** sur l’écran de connexion.
 - **Android TV et Google TV** — Ouvrez **Paramètres → Mises à jour**, téléchargez la version 1.2.2 et confirmez son installation dans Android.
 - **Windows** — Ouvrez **Paramètres → Mises à jour** et choisissez **Installer** après la vérification du fichier. Gardez votre compte Windows habituel.
-- **LG webOS** — Suivez les instructions de la TV pour [récupérer l’IPK 2.8.4][lg] et l’installer depuis votre ordinateur.
+- **LG webOS** — Suivez les instructions de la TV pour [récupérer l’IPK 2.8.5][lg] et l’installer depuis votre ordinateur.
 
 Pour les anciennes versions, consultez les [seuils de mise à jour manuelle](docs/installation.md#mises-à-jour).
 
@@ -126,11 +128,11 @@ Ouvrez la chaîne en plein écran pour vérifier le son. Sur TV, réglez le volu
 
 [Retour aux téléchargements](#téléchargements)
 
-[mobile]: https://raw.githubusercontent.com/StreamLineTV-cpu/Streamline/refs/tags/android-mobile-v1.0.2/StreamLine-Mobile-1.0.2.apk
-[mobile-sha]: https://raw.githubusercontent.com/StreamLineTV-cpu/Streamline/refs/tags/android-mobile-v1.0.2/StreamLine-Mobile-1.0.2.apk.sha256
+[mobile]: https://github.com/StreamLineTV-cpu/Streamline/releases/download/android-mobile-v1.0.3/StreamLine-Mobile-1.0.3.apk
+[mobile-sha]: https://github.com/StreamLineTV-cpu/Streamline/releases/download/android-mobile-v1.0.3/StreamLine-Mobile-1.0.3.apk.sha256
 [tv]: https://github.com/StreamLineTV-cpu/Streamline/releases/download/android-tv-v1.2.2/StreamLine-TV-1.2.2.apk
 [tv-sha]: https://github.com/StreamLineTV-cpu/Streamline/releases/download/android-tv-v1.2.2/StreamLine-TV-1.2.2.apk.sha256
-[win]: https://github.com/StreamLineTV-cpu/Streamline/releases/download/windows-v2.8.2/StreamLine-Setup-2.8.2-x64.exe
-[win-sha]: https://github.com/StreamLineTV-cpu/Streamline/releases/download/windows-v2.8.2/StreamLine-Setup-2.8.2-x64.exe.sha256
-[lg]: https://github.com/StreamLineTV-cpu/Streamline/releases/download/webos-v2.8.4/com.streamline.tv_2.8.4_all.ipk
-[lg-sha]: https://github.com/StreamLineTV-cpu/Streamline/releases/download/webos-v2.8.4/com.streamline.tv_2.8.4_all.ipk.sha256
+[win]: https://github.com/StreamLineTV-cpu/Streamline/releases/download/windows-v2.8.3/StreamLine-Setup-2.8.3-x64.exe
+[win-sha]: https://github.com/StreamLineTV-cpu/Streamline/releases/download/windows-v2.8.3/StreamLine-Setup-2.8.3-x64.exe.sha256
+[lg]: https://github.com/StreamLineTV-cpu/Streamline/releases/download/webos-v2.8.5/com.streamline.tv_2.8.5_all.ipk
+[lg-sha]: https://github.com/StreamLineTV-cpu/Streamline/releases/download/webos-v2.8.5/com.streamline.tv_2.8.5_all.ipk.sha256

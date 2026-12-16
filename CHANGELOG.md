@@ -2,6 +2,14 @@
 
 Retrouvez les [téléchargements par appareil](README.md#téléchargements) et les [publications avec leurs dates et empreintes SHA-256](https://github.com/StreamLineTV-cpu/Streamline/releases).
 
+## Android mobile 1.0.3, LG webOS 2.8.5 et Windows 2.8.3
+
+- Dans Séries, la liste des catégories reconnaît aussi le libellé `|DE| PRIME 4K` et le masque. Les titres restent accessibles dans le catalogue complet et la recherche.
+- Sur téléphone et tablette Android, StreamLine vérifie automatiquement les mises à jour. Pour lancer une recherche, ouvrez **Mon espace → Mises à jour**. Android vous demande de confirmer l’installation.
+- Pour passer de la 1.0.2 à la 1.0.3, installez [l’APK mobile](README.md#téléchargements) sur la version officielle existante sans la désinstaller.
+
+[Mobile et tablette](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/android-mobile-v1.0.3) · [LG webOS](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/webos-v2.8.5) · [Windows x64](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/windows-v2.8.3)
+
 ## Android mobile 1.0.2, Android TV et Google TV 1.2.2, LG webOS 2.8.4 et Windows 2.8.2
 
 - Films et séries affichent les catégories à gauche et les affiches à droite. Sur un petit écran tactile, la liste peut se replier.
