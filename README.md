@@ -28,9 +28,9 @@ Sur Android, choisissez **APK mobile** pour l’écran tactile ou **APK TV** pou
 
 **Avant l’installation**, [vérifiez l’empreinte SHA-256 du fichier](docs/installation.md#contrôle-du-fichier). En cas de différence, ne l’installez pas.
 
-**Ces quatre versions s’installent manuellement.** Sur Android et Windows, installez le fichier par-dessus votre version officielle. Sur LG, activez le mode développeur de la TV et installez l’IPK depuis un ordinateur.
+**StreamLine est déjà installé sur Android TV, Google TV ou Windows ?** Ouvrez **Paramètres → Mises à jour** pour télécharger la nouvelle version depuis l’application, puis confirmez l’installation. Si vous avez déjà la version du tableau, vous êtes à jour.
 
-La [recherche automatique des mises à jour](docs/installation.md#mises-à-jour) concerne les versions du canal signé. Les versions du tableau peuvent donc être plus récentes que celles proposées dans l’application.
+Sur **LG webOS**, la TV vous avertit et affiche les instructions. Installez l’IPK depuis un ordinateur en mode développeur. Sur **téléphone et tablette Android**, téléchargez l’APK mobile ci-dessus. [Vérifier si votre version reçoit les mises à jour](docs/installation.md#mises-à-jour).
 
 L’installateur Windows n’a pas de certificat d’éditeur Authenticode. Gardez les protections du système activées. **Fire TV** est encore en cours d’évaluation.
 
@@ -94,9 +94,9 @@ Ces captures montrent des versions antérieures. L’interface de votre version 
 Conservez le même profil et installez la nouvelle version par-dessus l’ancienne, sans effacer les données. Les favoris ne se synchronisent pas entre appareils.
 
 - **Téléphone et tablette Android** — Téléchargez manuellement le dernier [APK mobile](#téléchargements).
-- **Android TV et Google TV** — [Téléchargez l’APK TV 1.2.2][tv] et ouvrez-le sur votre appareil. Confirmez la mise à jour dans Android.
-- **Windows** — Pour la version 2.8.2, [téléchargez l’EXE][win], fermez StreamLine et suivez l’assistant avec votre compte Windows habituel.
-- **LG webOS** — La TV ne signale pas la version 2.8.4. [Téléchargez l’IPK][lg] et installez-le depuis votre ordinateur.
+- **Android TV et Google TV** — Ouvrez **Paramètres → Mises à jour**, téléchargez la version 1.2.2 et confirmez son installation dans Android.
+- **Windows** — Ouvrez **Paramètres → Mises à jour** et choisissez **Installer** après la vérification du fichier. Gardez votre compte Windows habituel.
+- **LG webOS** — Suivez les instructions de la TV pour [récupérer l’IPK 2.8.4][lg] et l’installer depuis votre ordinateur.
 
 Pour les anciennes versions, consultez les [seuils de mise à jour manuelle](docs/installation.md#mises-à-jour).
 
@@ -128,9 +128,9 @@ Ouvrez la chaîne en plein écran pour vérifier le son. Sur TV, réglez le volu
 
 [mobile]: https://raw.githubusercontent.com/StreamLineTV-cpu/Streamline/refs/tags/android-mobile-v1.0.2/StreamLine-Mobile-1.0.2.apk
 [mobile-sha]: https://raw.githubusercontent.com/StreamLineTV-cpu/Streamline/refs/tags/android-mobile-v1.0.2/StreamLine-Mobile-1.0.2.apk.sha256
-[tv]: https://raw.githubusercontent.com/StreamLineTV-cpu/Streamline/refs/tags/android-tv-manual-v1.2.2/StreamLine-TV-1.2.2.apk
-[tv-sha]: https://raw.githubusercontent.com/StreamLineTV-cpu/Streamline/refs/tags/android-tv-manual-v1.2.2/StreamLine-TV-1.2.2.apk.sha256
-[win]: https://github.com/StreamLineTV-cpu/Streamline/releases/download/windows-manual-v2.8.2/StreamLine-Setup-2.8.2-x64.exe
-[win-sha]: https://github.com/StreamLineTV-cpu/Streamline/releases/download/windows-manual-v2.8.2/StreamLine-Setup-2.8.2-x64.exe.sha256
-[lg]: https://raw.githubusercontent.com/StreamLineTV-cpu/Streamline/refs/tags/webos-manual-v2.8.4/com.streamline.tv_2.8.4_all.ipk
-[lg-sha]: https://raw.githubusercontent.com/StreamLineTV-cpu/Streamline/refs/tags/webos-manual-v2.8.4/com.streamline.tv_2.8.4_all.ipk.sha256
+[tv]: https://github.com/StreamLineTV-cpu/Streamline/releases/download/android-tv-v1.2.2/StreamLine-TV-1.2.2.apk
+[tv-sha]: https://github.com/StreamLineTV-cpu/Streamline/releases/download/android-tv-v1.2.2/StreamLine-TV-1.2.2.apk.sha256
+[win]: https://github.com/StreamLineTV-cpu/Streamline/releases/download/windows-v2.8.2/StreamLine-Setup-2.8.2-x64.exe
+[win-sha]: https://github.com/StreamLineTV-cpu/Streamline/releases/download/windows-v2.8.2/StreamLine-Setup-2.8.2-x64.exe.sha256
+[lg]: https://github.com/StreamLineTV-cpu/Streamline/releases/download/webos-v2.8.4/com.streamline.tv_2.8.4_all.ipk
+[lg-sha]: https://github.com/StreamLineTV-cpu/Streamline/releases/download/webos-v2.8.4/com.streamline.tv_2.8.4_all.ipk.sha256

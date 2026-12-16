@@ -8,8 +8,9 @@ Retrouvez les [téléchargements par appareil](README.md#téléchargements) et l
 - Les ajouts récents apparaissent en premier lorsque le fournisseur donne les informations nécessaires. Les catégories qui indiquent une meilleure définition passent en tête de la liste du fournisseur.
 - La catégorie « DE PRIME 4K » est masquée uniquement dans les séries. Ses titres restent accessibles dans le catalogue et la recherche.
 - Sur LG, l’accueil attend la préparation des trois catalogues et des catégories. En cas d’échec, un message permet de réessayer.
+- La [mise à jour intégrée](docs/installation.md#mises-à-jour) propose le téléchargement sur Android TV, Google TV et Windows. Sur LG, elle affiche les instructions d’installation. Sur mobile et tablette, le téléchargement reste manuel.
 
-[Mobile et tablette](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/android-mobile-v1.0.2) · [Android TV et Google TV](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/android-tv-manual-v1.2.2) · [LG webOS](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/webos-manual-v2.8.4) · [Windows x64](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/windows-manual-v2.8.2)
+[Mobile et tablette](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/android-mobile-v1.0.2) · [Android TV et Google TV](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/android-tv-v1.2.2) · [LG webOS](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/webos-v2.8.4) · [Windows x64](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/windows-v2.8.2)
 
 ## Android TV et Google TV 1.2.1 · Installation manuelle
 
