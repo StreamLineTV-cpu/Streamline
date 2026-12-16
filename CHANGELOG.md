@@ -2,6 +2,14 @@
 
 Retrouvez les [téléchargements par appareil](README.md#téléchargements) et les [publications avec leurs dates et empreintes SHA-256](https://github.com/StreamLineTV-cpu/Streamline/releases).
 
+## Android TV et Google TV 1.2.1 · Installation manuelle
+
+- Connexion avec le nom d’utilisateur et le mot de passe, sans adresse de serveur à saisir.
+- Réutilisation du lecteur de l’aperçu en plein écran et reprise du direct après une interruption.
+- Meilleure prise en compte de la pause et de la position de lecture après une mise en veille.
+- Sélection des pistes audio et des sous-titres selon les pistes disponibles et les formats pris en charge.
+- [Télécharger l’APK TV signé](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/android-tv-manual-v1.2.1) · [Installer la mise à jour](docs/installation.md#android-tv-et-google-tv). Conservez la 1.1.2 officielle pendant l’installation. L’application ne signalera pas cette version.
+
 ## LG webOS 2.8.1 · Installation manuelle
 
 - L’écran de connexion demande uniquement le nom d’utilisateur et le mot de passe.

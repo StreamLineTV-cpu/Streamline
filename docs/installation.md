@@ -42,11 +42,15 @@ Si vous utilisiez la version de test, la version officielle s’installe sépar�
 
 ## Android TV et Google TV
 
-[Publication TV 1.1.2](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/android-tv-v1.1.2) · Android TV 6 ou supérieur (API 23).
+[Publication TV 1.2.1](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/android-tv-manual-v1.2.1) · Android TV 6 ou supérieur (API 23).
 
-1. Choisissez **APK TV** pour utiliser la télécommande. Transférez le fichier vérifié sur l’appareil et ouvrez-le avec l’installateur Android.
+**La 1.2.1 s’installe manuellement.** Si vous avez déjà la 1.1.2 officielle, gardez-la installée. Les deux versions utilisent le même identifiant et le même certificat Android. Le canal de mise à jour intégré reste sur la [version 1.1.2](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/android-tv-v1.1.2).
+
+1. Téléchargez l’[APK TV 1.2.1](../README.md#téléchargements). Transférez le fichier vérifié sur l’appareil et ouvrez-le avec l’installateur Android.
 2. Si Android le demande, autorisez l’installation pour cette source uniquement. Confirmez avec la télécommande.
-3. Pour les mises à jour intégrées, ouvrez **Paramètres → Mises à jour**, choisissez **Mettre à jour** ou **Télécharger la mise à jour**, puis **Installer**. Si Android vous demande d’autoriser StreamLine, revenez ensuite dans l’application et sélectionnez de nouveau **Installer**. Confirmez dans la fenêtre Android.
+3. Ouvrez StreamLine. Si l’écran de connexion apparaît, saisissez votre nom d’utilisateur et votre mot de passe.
+
+Pour les versions annoncées par le canal de mise à jour intégré, ouvrez **Paramètres → Mises à jour**, choisissez **Mettre à jour** ou **Télécharger la mise à jour**, puis **Installer**. Si Android vous demande d’autoriser StreamLine, revenez ensuite dans l’application et sélectionnez de nouveau **Installer**. Confirmez dans la fenêtre Android.
 
 Le certificat d’une mise à jour doit correspondre à celui de la version déjà installée. Une version de test possède un identifiant distinct. Si vous annulez, l’ancienne version reste installée.
 
@@ -94,6 +98,8 @@ Les trois canaux utilisent des manifestes signés. La vérification sur GitHub n
 ### Versions testées sur appareil
 
 Le projet a confirmé des essais sur matériel pour Windows 2.7.0, LG webOS 2.7.0 et Android TV / Google TV 1.1.0. Les publications Windows et LG 2.7.2 et Android TV 1.1.2 indiquent que les contrôles logiciels ont réussi et que les essais sur matériel de ces révisions restent à confirmer.
+
+Pour Android TV et Google TV 1.2.1, les 34 tests automatisés ont réussi, dont 12 simulations Android. La mise à jour et la lecture sur un téléviseur physique restent à confirmer.
 
 Pour LG webOS 2.8.1, les essais de lecture ont été réalisés sous Chromium avec des flux de test. La validation sur téléviseur LG reste à confirmer.
 
