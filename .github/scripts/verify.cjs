@@ -6,7 +6,7 @@ const crypto=require('node:crypto');
 const protocol=require('./protocol.js');
 async function main(){
  const [dir,tag,mode]=process.argv.slice(2);
- assert.match(tag,/^(windows|webos|android-tv)-v[0-9]+\.[0-9]+\.[0-9]+$/);
+ assert.match(tag,/^(windows|webos|android-tv|android-mobile)-v[0-9]+\.[0-9]+\.[0-9]+$/);
  const [family,version]=tag.split('-v');
  const target=mode==='fire-tv'?'fire-tv':family;
  if(target==='fire-tv')assert.equal(family,'android-tv');
@@ -15,7 +15,7 @@ async function main(){
    repository:process.env.GITHUB_REPOSITORY,version:'0.0.0',build:0,key,target,package:family
  },crypto.webcrypto.subtle);
  assert.ok(m && m.version===version && Date.parse(m.publishedAt)<=Date.now()+300000);
- if(family==='android-tv')assert.ok(Number.isInteger(m.minSdk) && m.minSdk>=23);
+ if(family==='android-tv'||family==='android-mobile')assert.ok(Number.isInteger(m.minSdk) && m.minSdk>=23);
  const name=protocol.filename(family,version);
  if(!mode)assert.deepEqual(fs.readdirSync(dir).sort(),[name,name+'.sha256',target+'.json'].sort());
  const content=fs.readFileSync(path.join(dir,name));

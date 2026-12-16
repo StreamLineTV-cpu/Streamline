@@ -12,6 +12,7 @@
   function filename(target, v) {
     if (target === "windows") return "StreamLine-Setup-" + v + "-x64.exe";
     if (target === "webos") return "com.streamline.tv_" + v + "_all.ipk";
+    if (target === "android-mobile") return "StreamLine-Mobile-" + v + ".apk";
     return "StreamLine-TV-" + v + ".apk";
   }
   function locationFor(c, v) {

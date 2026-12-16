@@ -25,7 +25,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          for target in windows webos android-tv fire-tv; do
+          for target in windows webos android-tv android-mobile fire-tv; do
             file="candidate/releases/stable/$target.json"
             if [[ ! -f "$file" ]]; then test ! -f "releases/stable/$target.json"; continue; fi
             version="$(jq -er '.payload | fromjson | .version' "$file")"
