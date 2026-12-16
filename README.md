@@ -1,65 +1,129 @@
-<p align="center"><img src="assets/banner.svg" alt="StreamLine — Le direct, vos films et vos séries au même endroit." width="100%"></p>
+<p align="center">
+  <picture>
+    <source media="(max-width: 700px)" srcset="assets/banner-mobile.svg">
+    <img src="assets/banner.svg" width="100%" alt="StreamLine — Le direct, vos films et vos séries au même endroit. Windows, LG webOS, Android TV, Google TV, téléphones et tablettes Android.">
+  </picture>
+</p>
 
-<p align="center"><a href="#téléchargements">Téléchargements</a> · <a href="docs/installation.md">Installation</a> · <a href="#en-images">Captures</a> · <a href="CHANGELOG.md">Versions</a> · <a href="#assistance">Assistance</a></p>
+<p align="center">
+  <a href="#téléchargements"><strong>Téléchargements</strong></a>
+  · <a href="docs/installation.md">Installation</a>
+  · <a href="#captures">Captures</a>
+  · <a href="CHANGELOG.md">Nouveautés</a>
+  · <a href="#assistance">Assistance</a>
+</p>
 
-StreamLine réunit les chaînes, le guide des programmes et la vidéo à la demande de votre abonnement Xtream Codes. Parcourez les chaînes avec un aperçu muet, ouvrez le direct en plein écran ou reprenez un épisode là où vous l’avez laissé.
-
-Les favoris, l’historique et les réglages restent sur votre appareil. Vous pouvez retirer un titre de **Continuer à regarder** en conservant sa position de lecture. Les pistes audio, les sous-titres et le guide dépendent du fournisseur et de l’appareil.
+**StreamLine** réunit le direct, le guide TV, les films et les séries de votre abonnement Xtream Codes. Reprenez un épisode là où vous l’avez laissé.
 
 ## Téléchargements
 
-Retrouvez les [versions publiées](https://github.com/StreamLineTV-cpu/Streamline/releases), avec leurs notes et les empreintes SHA-256 des installateurs. Les canaux de mise à jour Windows, LG webOS et Android TV disposent de manifestes signés.
+Sur Android, choisissez **APK mobile** pour l’écran tactile ou **APK TV** pour la télécommande.
 
-| Appareil | Téléchargement | Mise à jour |
-|---|---|---|
-| Téléphones et tablettes Android | [APK 1.0.1](https://raw.githubusercontent.com/StreamLineTV-cpu/Streamline/refs/tags/android-mobile-v1.0.1/StreamLine-Mobile-1.0.1.apk) · [SHA-256](https://raw.githubusercontent.com/StreamLineTV-cpu/Streamline/refs/tags/android-mobile-v1.0.1/StreamLine-Mobile-1.0.1.apk.sha256) | [Téléchargement manuel](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/android-mobile-v1.0.1) |
-| Android TV et Google TV | [APK 1.1.2](https://github.com/StreamLineTV-cpu/Streamline/releases/download/android-tv-v1.1.2/StreamLine-TV-1.1.2.apk) | Téléchargement dans StreamLine, confirmation dans Android |
-| Windows 10 et 11 x64 | [EXE 2.7.2](https://github.com/StreamLineTV-cpu/Streamline/releases/download/windows-v2.7.2/StreamLine-Setup-2.7.2-x64.exe) | Téléchargement dans StreamLine, puis assistant Windows |
-| LG webOS | [IPK 2.7.2](https://github.com/StreamLineTV-cpu/Streamline/releases/download/webos-v2.7.2/com.streamline.tv_2.7.2_all.ipk) | Alerte sur le téléviseur, installation depuis un ordinateur |
-| Fire TV Stick | En évaluation | Canal fermé en attendant les essais sur appareil |
+| Guide par appareil | Télécharger |
+| --- | --- |
+| [Téléphone ou tablette Android](docs/installation.md#téléphones-et-tablettes-android) | **[APK mobile 1.0.1][mobile]** · [SHA‑256][mobile-sha] |
+| [Android TV ou Google TV](docs/installation.md#android-tv-et-google-tv) | **[APK TV 1.1.2][tv]** · [SHA‑256][tv-sha] |
+| [Windows 10 ou 11 x64](docs/installation.md#windows-10-et-11-x64) | **[EXE 2.7.2][win]** · [SHA‑256][win-sha] |
+| [Téléviseur LG webOS](docs/installation.md#lg-webos) | **[IPK 2.7.2][lg]** · [SHA‑256][lg-sha] |
 
-Le propriétaire du projet confirme avoir testé Windows 2.7.0, LG webOS 2.7.0 et Android TV / Google TV 1.1.0 sur matériel. Les nouvelles révisions ont passé les contrôles logiciels. Leur validation sur matériel reste à confirmer.
+**Avant l’installation**, [vérifiez l’empreinte SHA-256 du fichier](docs/installation.md#contrôle-du-fichier). En cas de différence, ne l’installez pas.
 
-Le téléchargement de StreamLine ne fournit ni abonnement, ni chaîne, ni playlist. Utilisez uniquement des sources dont vous détenez les droits d’accès.
+Sur **LG**, l’installation nécessite un ordinateur et le mode développeur. Sur **Windows**, l’installateur n’a pas de certificat d’éditeur Authenticode. Gardez les protections du système activées. **Fire TV** est encore en cours d’évaluation.
 
-## En images
+[Guide d’installation et de mise à jour](docs/installation.md) · [Toutes les versions publiées](https://github.com/StreamLineTV-cpu/Streamline/releases)
 
-| Windows · Connexion | LG webOS · Catégories |
-|:----:|:----:|
-| ![Écran de connexion Windows](assets/windows.png) | ![Sélecteur de catégories LG](assets/webos.png) |
+## Première connexion
 
-<p align="center"><img src="assets/android-tv.png" alt="Aperçu d’une chaîne de test sur Android TV" width="84%"></p>
+StreamLine est un lecteur IPTV fourni **sans abonnement, chaîne ni playlist**. Utilisez uniquement des sources auxquelles vous êtes autorisé à accéder.
 
-Captures réelles des interfaces Windows 2.6.1, LG 2.6.0 en navigateur et Android TV 1.0.0 sur émulateur. Les images du catalogue et les chaînes de contrôle illustrent les essais. Aucun contenu n’est fourni avec le lecteur.
+- **Téléphone et tablette Android** — Saisissez votre identifiant et votre mot de passe. StreamLine sélectionne automatiquement le serveur.
+- **Android TV, Google TV, LG webOS et Windows** — Préparez aussi l’adresse du serveur fournie avec votre abonnement. Si l’application la demande, privilégiez l’adresse HTTPS de votre fournisseur.
 
-## Premiers pas
+Sur un appareil partagé, désactivez la mémorisation des identifiants. Vos favoris, votre historique et vos réglages restent sur l’appareil.
 
-1. Consultez le [guide d’installation](docs/installation.md) et vérifiez l’empreinte du paquet.
-2. Sur téléphone ou tablette Android, saisissez votre identifiant et votre mot de passe. StreamLine sélectionne le serveur automatiquement. Sur les autres appareils, indiquez aussi le serveur si demandé et préférez une adresse HTTPS. Sur un appareil partagé, désactivez la mémorisation.
-3. Sur TV, utilisez les flèches, OK et Retour. Sur PC, utilisez la souris ou le clavier. Ctrl + K ouvre la recherche et Échap ferme le panneau actif.
+## Dans votre bibliothèque
 
-## Trouver un titre
+- **Direct et guide TV** — Parcourez les catégories, retrouvez vos chaînes favorites et consultez les programmes disponibles.
+- **Films et séries** — Reprenez un titre depuis **Continuer à regarder**. Vous pouvez l’en retirer sans effacer votre position de lecture.
+- **Lecture tactile** — Sur téléphone, le plein écran passe en paysage. Revenez au lecteur intégré sans perdre votre position.
+- **Recherche sur TV et PC** — Dès deux caractères, jusqu’à cinq films ou séries de votre catalogue apparaissent. La recherche complète reste accessible.
+- **Épisode suivant sur TV et PC** — Un décompte de 30 secondes vous laisse le temps de continuer ou d’annuler. Si l’ordre des épisodes est connu, la lecture peut passer à la saison suivante.
 
-Saisissez au moins deux caractères. Jusqu’à cinq films ou séries de votre catalogue apparaissent avec leur affiche si disponible. Choisissez un titre avec ↓ puis OK ou Entrée, ou cliquez sur sa ligne. Vous pouvez aussi lancer la recherche complète. Les suggestions sont calculées sur l’appareil.
+Le guide, les pistes audio et les sous-titres dépendent du fournisseur, du flux et des formats pris en charge par l’appareil.
 
-## Passer à l’épisode suivant
+## Captures
 
-À la fin d’un épisode, StreamLine propose le suivant pendant 30 secondes, y compris au changement de saison. Appuyez sur **OK** ou **Entrée** pour le lancer immédiatement, ou sur **Retour** ou **Échap** pour annuler. Sans intervention, la lecture démarre à la fin du décompte. Chaque profil peut désactiver cette fonction dans **Paramètres → Enchaînement automatique des épisodes**.
+### Android TV · Liste des chaînes et aperçu du direct
+
+[![Catégories, chaîne sélectionnée, aperçu du direct et accès au guide TV](assets/android-tv.png)](assets/android-tv.png)
+
+*Version 1.0.0 sur émulateur Android TV. La chaîne et le programme affichés servent aux essais.*
+
+<details>
+<summary><strong>LG webOS · Parcourir les films par catégorie</strong></summary>
+
+[![Choix de la catégorie au-dessus des affiches de films](assets/webos.png)](assets/webos.png)
+
+*Version 2.6.0 de l’interface webOS dans un navigateur.*
+
+</details>
+
+<details>
+<summary><strong>Windows · Écran de connexion</strong></summary>
+
+[![Formulaire de connexion Xtream Codes et choix du fond d’écran](assets/windows.png)](assets/windows.png)
+
+*Version 2.6.1 sous Windows.*
+
+</details>
+
+Ces captures montrent des versions antérieures. L’interface de votre version peut différer.
 
 ## Questions fréquentes
 
-**Comment obtenir une mise à jour ?**
-Sur téléphone et tablette Android, téléchargez le dernier APK mobile depuis le tableau ci-dessus et installez-le par-dessus la version officielle. Sur les appareils qui proposent une mise à jour intégrée, ouvrez **Paramètres → Mises à jour**. La vérification est également automatique. Sélectionnez **Plus tard** pour reporter la notification. Les anciens clients antérieurs à ce mécanisme nécessitent une première installation manuelle.
+<details>
+<summary><strong>Comment mettre StreamLine à jour sans perdre mes favoris ?</strong></summary>
 
-**Comment régler le son ?**
-Sur PC, utilisez le curseur du lecteur ou son bouton muet. Sur téléviseur, utilisez la télécommande. L’aperçu du direct reste muet jusqu’à l’ouverture du lecteur.
+Conservez le même profil et installez la nouvelle version par-dessus l’ancienne, sans effacer les données. Les favoris ne se synchronisent pas entre appareils.
 
-**Pourquoi une piste ou un programme manque-t-il ?**
-Les données de guide et les pistes varient selon le flux. Le décodeur doit prendre en charge le format. Un flux disponible sur PC peut avoir un comportement différent sur une TV.
+- **Téléphone et tablette Android** — Téléchargez manuellement le dernier [APK mobile](#téléchargements).
+- **Android TV et Google TV** — Ouvrez **Paramètres → Mises à jour** puis confirmez l’installation dans Android.
+- **Windows** — Téléchargez la mise à jour depuis les paramètres et suivez l’assistant.
+- **LG webOS** — La TV affiche les instructions. Installez l’IPK depuis votre ordinateur.
 
-**Mes favoris seront-ils conservés ?**
-Installez la nouvelle version par-dessus l’ancienne, avec le même compte système. Évitez de supprimer les données de l’application. Les favoris ne sont pas synchronisés entre appareils.
+Pour les anciennes versions, consultez les [seuils de mise à jour manuelle](docs/installation.md#mises-à-jour).
+
+</details>
+
+<details>
+<summary><strong>Comment naviguer et contrôler l’épisode suivant sur TV ou PC ?</strong></summary>
+
+Sur TV, utilisez les flèches de la télécommande. Sur PC, utilisez la souris ou le clavier. **Ctrl + K** ouvre la recherche et **Échap** ferme le panneau actif.
+
+Pendant le décompte, **OK** ou **Entrée** lance la suite, **Retour** ou **Échap** annule. Pour désactiver cette fonction sur votre profil, ouvrez **Paramètres → Enchaînement automatique des épisodes**.
+
+</details>
+
+<details>
+<summary><strong>Comment régler le son si l’aperçu est muet ?</strong></summary>
+
+Ouvrez la chaîne en plein écran pour vérifier le son. Sur TV, réglez le volume avec la télécommande. Sur PC, vérifiez le curseur du lecteur et le bouton de sourdine. La disponibilité des pistes peut varier d’un appareil à l’autre.
+
+</details>
 
 ## Assistance
 
-[Signaler un problème](https://github.com/StreamLineTV-cpu/Streamline/issues/new/choose) en indiquant le modèle, le système, la version de StreamLine et les étapes pour reproduire le défaut. **Ne joignez ni identifiants, ni URL de serveur ou de flux, ni fichier de playlist.** Pour une faille, consultez la [politique de sécurité](SECURITY.md).
+[Signaler un problème sur GitHub](https://github.com/StreamLineTV-cpu/Streamline/issues/new/choose) en précisant le modèle de l’appareil, la version du système, celle de StreamLine et les étapes pour reproduire le problème.
+
+**Les signalements sont publics.** Ne partagez aucun identifiant, mot de passe, lien de serveur ou de flux, jeton, fichier de playlist ou journal brut. Masquez les données personnelles sur vos captures. Pour une faille, suivez la [procédure de sécurité](SECURITY.md).
+
+[Retour aux téléchargements](#téléchargements)
+
+[mobile]: https://raw.githubusercontent.com/StreamLineTV-cpu/Streamline/refs/tags/android-mobile-v1.0.1/StreamLine-Mobile-1.0.1.apk
+[mobile-sha]: https://raw.githubusercontent.com/StreamLineTV-cpu/Streamline/refs/tags/android-mobile-v1.0.1/StreamLine-Mobile-1.0.1.apk.sha256
+[tv]: https://github.com/StreamLineTV-cpu/Streamline/releases/download/android-tv-v1.1.2/StreamLine-TV-1.1.2.apk
+[tv-sha]: https://github.com/StreamLineTV-cpu/Streamline/releases/download/android-tv-v1.1.2/StreamLine-TV-1.1.2.apk.sha256
+[win]: https://github.com/StreamLineTV-cpu/Streamline/releases/download/windows-v2.7.2/StreamLine-Setup-2.7.2-x64.exe
+[win-sha]: https://github.com/StreamLineTV-cpu/Streamline/releases/download/windows-v2.7.2/StreamLine-Setup-2.7.2-x64.exe.sha256
+[lg]: https://github.com/StreamLineTV-cpu/Streamline/releases/download/webos-v2.7.2/com.streamline.tv_2.7.2_all.ipk
+[lg-sha]: https://github.com/StreamLineTV-cpu/Streamline/releases/download/webos-v2.7.2/com.streamline.tv_2.7.2_all.ipk.sha256

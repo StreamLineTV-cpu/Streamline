@@ -1,6 +1,13 @@
 # Historique
 
-La date de diffusion et les empreintes des fichiers approuvés figurent dans chaque [publication](https://github.com/StreamLineTV-cpu/Streamline/releases).
+Retrouvez les [téléchargements par appareil](README.md#téléchargements) et les [publications avec leurs dates et empreintes SHA-256](https://github.com/StreamLineTV-cpu/Streamline/releases).
+
+## Téléphones et tablettes Android 1.0.1
+
+- Un même APK pour téléphone et tablette, avec une interface tactile adaptée à la taille de l’écran.
+- Connexion par identifiant et mot de passe avec sélection automatique du serveur.
+- Direct, films et épisodes. Sur téléphone, le plein écran passe en paysage et le retour au lecteur intégré conserve la position.
+- [Installation et mises à jour manuelles](docs/installation.md#téléphones-et-tablettes-android). La [publication mobile](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/android-mobile-v1.0.1) précise les limites de Google Cast et les essais restant à faire sur un récepteur physique.
 
 ## Android TV et Google TV 1.1.2 · Windows et LG webOS 2.7.2
 

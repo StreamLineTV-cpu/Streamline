@@ -8,7 +8,7 @@ body:
     id: platform
     attributes:
       label: Plateforme
-      options: [Windows, LG webOS, Android TV, Google TV, Fire TV]
+      options: [Android mobile, Tablette Android, Android TV, Google TV, Windows, LG webOS, Fire TV (en évaluation)]
     validations:
       required: true
   - type: input

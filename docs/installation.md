@@ -1,47 +1,107 @@
 # Installer et mettre à jour StreamLine
 
-Utilisez les fichiers de la [publication correspondant à votre appareil](https://github.com/StreamLineTV-cpu/Streamline/releases). N’installez rien en cas de différence d’empreinte. Une mise à jour conserve le même identifiant d’application. Ne désinstallez pas l’ancienne version.
+[Téléchargements](../README.md#téléchargements) · [Android mobile](#téléphones-et-tablettes-android) · [Android TV et Google TV](#android-tv-et-google-tv) · [Windows](#windows-10-et-11-x64) · [LG webOS](#lg-webos) · [Mises à jour](#mises-à-jour)
+
+Choisissez le fichier qui correspond à votre appareil dans le [tableau des téléchargements](../README.md#téléchargements). Pour une mise à jour, conservez la version déjà installée et utilisez le même profil. Ne supprimez pas les données de l’application.
 
 ## Contrôle du fichier
 
-Dans PowerShell, utilisez le nom exact du fichier reçu puis comparez le résultat avec la ligne du fichier .sha256 joint.
+Le lien **SHA-256** à côté du téléchargement ouvre un petit fichier texte. La suite de 64 caractères qu’il contient identifie le fichier attendu. Vous la trouverez aussi dans les [notes de publication](https://github.com/StreamLineTV-cpu/Streamline/releases). Sur mobile, comparez l’empreinte de **l’APK**, distincte de celle du certificat.
+
+1. Téléchargez le fichier sur votre ordinateur, même si vous comptez ensuite le transférer sur une TV ou un téléphone.
+2. Ouvrez PowerShell ou le terminal dans le dossier du téléchargement. Utilisez la commande correspondant à votre système en remplaçant `nom-du-fichier` par le nom complet, extension comprise.
+3. Comparez les 64 caractères du résultat avec l’empreinte publiée. Les majuscules et les minuscules sont équivalentes. **Si les valeurs diffèrent, n’installez pas le fichier.**
+
+**Windows · PowerShell**
 
 ```powershell
 Get-FileHash -Algorithm SHA256 -LiteralPath ".\nom-du-fichier"
 ```
 
-Sous Linux, dans le dossier contenant le paquet et son empreinte, utilisez `sha256sum -c nom-du-fichier.sha256`. Sous macOS, utilisez `shasum -a 256 nom-du-fichier`.
+**macOS · Terminal**
 
-## Windows 10 et 11 x64
+```sh
+shasum -a 256 "nom-du-fichier"
+```
 
-1. Fermez StreamLine et lancez le fichier EXE de votre publication depuis votre compte habituel.
-2. Choisissez le raccourci Bureau si souhaité. L’application s’installe pour l’utilisateur courant.
-3. Les nouvelles versions compatibles peuvent ensuite être téléchargées dans Paramètres → Mises à jour. Sélectionnez **Installer** après vérification. Si l’assistant est annulé, rouvrez la version installée.
+**Linux · Terminal**
 
-La signature du manifeste ne remplace pas Authenticode. Les installateurs actuels n’ont pas de certificat d’éditeur Windows. Ne désactivez aucune protection Windows.
+```sh
+sha256sum "nom-du-fichier"
+```
 
-## LG webOS
+## Téléphones et tablettes Android
 
-L’IPK est destiné au mode développeur de webOS TV. Ce canal ne constitue pas une distribution LG Content Store. Conservez une session Developer Mode active et vérifiez sa durée auprès de LG. L’expiration du mode développeur peut entraîner la suppression des applications installées par ce biais.
+[Publication mobile 1.0.1](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/android-mobile-v1.0.1) · Android 6 ou supérieur. Certains flux avec redirection vidéo nécessitent Android 7 ou supérieur.
 
-1. Associez la TV à webOS Studio sur un ordinateur du même réseau.
-2. Vérifiez le SHA-256 de l’IPK. Dans webOS Studio, utilisez **Install Application** sur le téléviseur sélectionné.
-3. Rouvrez StreamLine. En cas de mise à jour, les instructions et l’empreinte sont affichées sur le téléviseur. L’installation reste à effectuer depuis l’ordinateur.
+1. Choisissez **APK mobile**, le même fichier pour téléphone et tablette. Le lien figure dans le texte de la publication, au-dessus des archives de code source.
+2. Après vérification, ouvrez le fichier APK sur l’appareil. Si Android demande une autorisation, accordez-la uniquement à la source choisie pour l’installation. Vous pouvez la retirer ensuite.
+3. Confirmez l’installation. Ouvrez StreamLine et saisissez votre identifiant et votre mot de passe. Le serveur est sélectionné automatiquement.
+
+Si vous utilisiez la version de test, la version officielle s’installe séparément et demande une nouvelle connexion. Les mises à jour mobiles se téléchargent manuellement depuis GitHub.
 
 ## Android TV et Google TV
 
-L’APK de production cible Android TV à partir de l’API 23. Le certificat du fichier doit correspondre à celui de la version déjà installée. Une version debug a un identifiant séparé.
+[Publication TV 1.1.2](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/android-tv-v1.1.2) · Android TV 6 ou supérieur (API 23).
 
-1. Transférez l’APK vérifié sur l’appareil et ouvrez-le avec son installateur système. Le système peut demander une autorisation pour cette source.
-2. Confirmez l’installation avec la télécommande. Sur un appareil de développement déjà associé, `adb install -r nom-du-fichier.apk` conserve les données.
-3. À partir de la version 1.1.0, ouvrez **Paramètres → Mises à jour** puis choisissez **Mettre à jour** ou **Télécharger la mise à jour**, puis **Installer**. Si Android le demande, autorisez StreamLine à installer des applications depuis cette source. Revenez dans l’application et sélectionnez de nouveau **Installer**. Confirmez la mise à jour dans la fenêtre Android. En cas de refus, l’ancienne application reste installée.
+1. Choisissez **APK TV** pour utiliser la télécommande. Transférez le fichier vérifié sur l’appareil et ouvrez-le avec l’installateur Android.
+2. Si Android le demande, autorisez l’installation pour cette source uniquement. Confirmez avec la télécommande.
+3. Pour les mises à jour intégrées, ouvrez **Paramètres → Mises à jour**, choisissez **Mettre à jour** ou **Télécharger la mise à jour**, puis **Installer**. Si Android vous demande d’autoriser StreamLine, revenez ensuite dans l’application et sélectionnez de nouveau **Installer**. Confirmez dans la fenêtre Android.
+
+Le certificat d’une mise à jour doit correspondre à celui de la version déjà installée. Une version de test possède un identifiant distinct. Si vous annulez, l’ancienne version reste installée.
+
+<details>
+<summary>Installation avancée avec ADB</summary>
+
+Sur un appareil de développement déjà associé, `adb install -r nom-du-fichier.apk` met à jour une version compatible en conservant ses données.
+
+</details>
+
+## Windows 10 et 11 x64
+
+[Publication Windows 2.7.2](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/windows-v2.7.2)
+
+1. Fermez StreamLine et ouvrez le fichier **EXE** vérifié depuis votre compte habituel.
+2. Suivez l’assistant et choisissez si vous souhaitez un raccourci sur le Bureau. L’application s’installe pour l’utilisateur courant.
+3. Pour les mises à jour intégrées, ouvrez **Paramètres → Mises à jour** et choisissez **Installer** après vérification. Si vous annulez, rouvrez la version installée.
+
+Les installateurs actuels n’ont pas de certificat d’éditeur Authenticode. La signature du manifeste de mise à jour ne remplace pas ce certificat. **Ne désactivez aucune protection Windows.**
+
+## LG webOS
+
+[Publication LG 2.7.2](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/webos-v2.7.2) · Prévoyez un ordinateur sur le même réseau que la TV.
+
+L’installation de l’**IPK** se fait en mode développeur, hors du LG Content Store. **Gardez la session Developer Mode active.** Vérifiez sa durée auprès de LG. Son expiration peut entraîner la suppression des applications installées de cette manière.
+
+1. Associez la TV à webOS Studio sur votre ordinateur.
+2. Sélectionnez le téléviseur, puis **Install Application** et choisissez le fichier IPK vérifié.
+3. Rouvrez StreamLine. Lors d’une mise à jour, la TV affiche les instructions et l’empreinte SHA-256. Répétez l’installation depuis l’ordinateur.
+
+## Mises à jour
+
+**Sur téléphone et tablette Android**, récupérez le dernier [APK mobile](../README.md#téléchargements) et installez-le par-dessus la version officielle. La vérification périodique décrite ci-dessous ne concerne pas cette édition.
+
+**Sur Android TV, Google TV, Windows et LG webOS**, le mécanisme intégré s’applique à partir des versions Android TV 1.1.0, Windows 2.7.0 et LG 2.7.0. Si vous utilisez une version antérieure, effectuez d’abord une mise à jour manuelle.
+
+- StreamLine recherche une version stable environ cinq secondes après l’ouverture, puis toutes les douze heures tant que l’application est active. Vous pouvez aussi ouvrir **Paramètres → Mises à jour**.
+- **Plus tard** reporte de 24 heures le rappel de cette version. Après une interruption, relancez la recherche et le téléchargement.
+- Sur TV Android et Windows, le fichier se télécharge à votre demande. Sur LG, la TV indique comment installer la mise à jour depuis votre ordinateur.
+
+Les trois canaux utilisent des manifestes signés. La vérification sur GitHub n’envoie ni vos identifiants Xtream, ni vos recherches, ni votre bibliothèque. Aucune mise à jour ne nécessite votre mot de passe IPTV.
+
+### Versions testées sur appareil
+
+Le projet a confirmé des essais sur matériel pour Windows 2.7.0, LG webOS 2.7.0 et Android TV / Google TV 1.1.0. Les publications Windows et LG 2.7.2 et Android TV 1.1.2 indiquent que les contrôles logiciels ont réussi et que les essais sur matériel de ces révisions restent à confirmer.
 
 ## Fire TV Stick
 
-Compatibilité en évaluation. Fire OS 5 est sous le niveau minimal du paquet. Fire OS 6, 7 et 8 nécessitent chacun un essai du lanceur, du décodage et de l’installateur. Les appareils utilisant Vega OS ne peuvent pas exécuter cet APK Android. Aucun second APK n’est proposé. Sur un appareil Fire OS de test associé à ADB, la procédure de mise à niveau reste `adb install -r nom-du-fichier.apk`. Les menus et autorisations Amazon diffèrent de ceux de Google TV.
+La compatibilité reste en évaluation. Aucune version Fire TV validée n’est proposée.
 
-## Fréquence et confidentialité
+<details>
+<summary>État des essais Fire TV</summary>
 
-StreamLine cherche une version stable environ cinq secondes après son ouverture, puis toutes les douze heures tant que l’application est active. **Plus tard** reporte de 24 heures le rappel de cette version. Vous pouvez vérifier manuellement dans **Paramètres → Mises à jour**. Un problème de réseau ne bloque pas la lecture. L’application interroge GitHub sans envoyer vos identifiants Xtream, vos recherches ou votre bibliothèque.
+Fire OS 5 est sous le niveau minimal du paquet. Fire OS 6, 7 et 8 nécessitent chacun un essai du lanceur, du décodage et de l’installateur. Les appareils utilisant Vega OS ne peuvent pas exécuter cet APK Android. Les menus et autorisations Amazon diffèrent de ceux de Google TV.
 
-Les versions antérieures à Android TV 1.1.0, Windows 2.7.0 et LG 2.7.0 ont besoin d’une première installation manuelle. L’APK et l’EXE se téléchargent ensuite sur demande. Gardez le même profil. En cas d’interruption, relancez la recherche et le téléchargement. Sur LG, la TV affiche les instructions et le SHA-256. Seule la mise à jour d’une version distribuée par la boutique LG peut suivre le circuit de cette boutique.
+</details>
+
+[Retour aux téléchargements](../README.md#téléchargements) · [Obtenir de l’aide](../README.md#assistance)
