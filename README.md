@@ -8,10 +8,11 @@ Les favoris, l’historique et les réglages restent sur votre appareil. Vous po
 
 ## Téléchargements
 
-Retrouvez les [versions publiées](https://github.com/StreamLineTV-cpu/Streamline/releases), avec un installateur, ses notes, son empreinte SHA-256 et un manifeste signé pour chaque appareil.
+Retrouvez les [versions publiées](https://github.com/StreamLineTV-cpu/Streamline/releases), avec leurs notes et les empreintes SHA-256 des installateurs. Les canaux de mise à jour Windows, LG webOS et Android TV disposent de manifestes signés.
 
 | Appareil | Téléchargement | Mise à jour |
 |---|---|---|
+| Téléphones et tablettes Android | [APK 1.0.1](https://raw.githubusercontent.com/StreamLineTV-cpu/Streamline/refs/tags/android-mobile-v1.0.1/StreamLine-Mobile-1.0.1.apk) · [SHA-256](https://raw.githubusercontent.com/StreamLineTV-cpu/Streamline/refs/tags/android-mobile-v1.0.1/StreamLine-Mobile-1.0.1.apk.sha256) | [Téléchargement manuel](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/android-mobile-v1.0.1) |
 | Android TV et Google TV | [APK 1.1.2](https://github.com/StreamLineTV-cpu/Streamline/releases/download/android-tv-v1.1.2/StreamLine-TV-1.1.2.apk) | Téléchargement dans StreamLine, confirmation dans Android |
 | Windows 10 et 11 x64 | [EXE 2.7.2](https://github.com/StreamLineTV-cpu/Streamline/releases/download/windows-v2.7.2/StreamLine-Setup-2.7.2-x64.exe) | Téléchargement dans StreamLine, puis assistant Windows |
 | LG webOS | [IPK 2.7.2](https://github.com/StreamLineTV-cpu/Streamline/releases/download/webos-v2.7.2/com.streamline.tv_2.7.2_all.ipk) | Alerte sur le téléviseur, installation depuis un ordinateur |
@@ -34,7 +35,7 @@ Captures réelles des interfaces Windows 2.6.1, LG 2.6.0 en navigateur et Androi
 ## Premiers pas
 
 1. Consultez le [guide d’installation](docs/installation.md) et vérifiez l’empreinte du paquet.
-2. Saisissez votre serveur, votre nom d’utilisateur et votre mot de passe Xtream Codes. Préférez une adresse HTTPS. Sur un appareil partagé, désactivez la mémorisation.
+2. Sur téléphone ou tablette Android, saisissez votre identifiant et votre mot de passe. StreamLine sélectionne le serveur automatiquement. Sur les autres appareils, indiquez aussi le serveur si demandé et préférez une adresse HTTPS. Sur un appareil partagé, désactivez la mémorisation.
 3. Sur TV, utilisez les flèches, OK et Retour. Sur PC, utilisez la souris ou le clavier. Ctrl + K ouvre la recherche et Échap ferme le panneau actif.
 
 ## Trouver un titre
@@ -48,7 +49,7 @@ Saisissez au moins deux caractères. Jusqu’à cinq films ou séries de votre c
 ## Questions fréquentes
 
 **Comment obtenir une mise à jour ?**
-Dans Paramètres, ouvrez **Mises à jour**. La vérification est également automatique. Sélectionnez **Plus tard** pour reporter la notification. Les anciens clients antérieurs à ce mécanisme nécessitent une première installation manuelle.
+Sur téléphone et tablette Android, téléchargez le dernier APK mobile depuis le tableau ci-dessus et installez-le par-dessus la version officielle. Sur les appareils qui proposent une mise à jour intégrée, ouvrez **Paramètres → Mises à jour**. La vérification est également automatique. Sélectionnez **Plus tard** pour reporter la notification. Les anciens clients antérieurs à ce mécanisme nécessitent une première installation manuelle.
 
 **Comment régler le son ?**
 Sur PC, utilisez le curseur du lecteur ou son bouton muet. Sur téléviseur, utilisez la télécommande. L’aperçu du direct reste muet jusqu’à l’ouverture du lecteur.
