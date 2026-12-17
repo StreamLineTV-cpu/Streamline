@@ -2,6 +2,14 @@
 
 Retrouvez les [téléchargements par appareil](README.md#téléchargements) et les [publications avec leurs dates et empreintes SHA-256](https://github.com/StreamLineTV-cpu/Streamline/releases).
 
+## Android TV et Google TV 1.2.3
+
+- Dans Séries, la liste des catégories masque aussi `|DE| PRIME 4K`. Les titres restent accessibles.
+- Après une interruption du direct, StreamLine peut rouvrir la même chaîne lorsque des segments HLS expirent ou que le lecteur prend trop de retard. Les tentatives sont limitées et une chaîne qui fonctionne continue sans rechargement programmé.
+- Si les coupures se répètent, vérifiez la connexion puis réessayez. La mise à jour est disponible dans **Paramètres → Mises à jour**.
+
+[Publication TV](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/android-tv-v1.2.3) · [Installation](docs/installation.md#android-tv-et-google-tv)
+
 ## Android mobile 1.0.3, LG webOS 2.8.5 et Windows 2.8.3
 
 - Dans Séries, la liste des catégories reconnaît aussi le libellé `|DE| PRIME 4K` et le masque. Les titres restent accessibles dans le catalogue complet et la recherche.

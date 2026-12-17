@@ -46,13 +46,13 @@ Si vous utilisiez la version de test, la version officielle s’installe sépar�
 
 ## Android TV et Google TV
 
-[Publication TV 1.2.2](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/android-tv-v1.2.2) · Android TV 6 ou supérieur (API 23).
+[Publication TV 1.2.3](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/android-tv-v1.2.3) · Android TV 6 ou supérieur (API 23).
 
 **Depuis StreamLine 1.1.0 ou une version ultérieure**, ouvrez **Paramètres → Mises à jour**. Choisissez **Mettre à jour** ou **Télécharger la mise à jour**, puis **Installer**. Si Android demande une autorisation, accordez-la à StreamLine, revenez dans l’application et sélectionnez de nouveau **Installer**. Confirmez dans la fenêtre Android.
 
 **Première installation ou mise à jour manuelle**
 
-1. Téléchargez l’[APK TV 1.2.2](../README.md#téléchargements). Transférez le fichier vérifié sur l’appareil et ouvrez-le avec l’installateur Android.
+1. Téléchargez l’[APK TV 1.2.3](../README.md#téléchargements). Transférez le fichier vérifié sur l’appareil et ouvrez-le avec l’installateur Android.
 2. Si Android le demande, autorisez l’installation pour cette source uniquement. Confirmez avec la télécommande.
 3. Ouvrez StreamLine. Si l’écran de connexion apparaît, saisissez votre nom d’utilisateur et votre mot de passe.
 
@@ -99,7 +99,7 @@ Si vous avez déjà installé la version indiquée pour votre appareil, vous êt
 | Plateforme | Version du canal intégré | Installation manuelle |
 | --- | --- | --- |
 | Windows x64 | [2.8.3](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/windows-v2.8.3) | [2.8.3](#windows-10-et-11-x64) |
-| Android TV et Google TV | [1.2.2](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/android-tv-v1.2.2) | [1.2.2](#android-tv-et-google-tv) |
+| Android TV et Google TV | [1.2.3](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/android-tv-v1.2.3) | [1.2.3](#android-tv-et-google-tv) |
 | LG webOS | [2.8.5](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/webos-v2.8.5) · Instructions sur la TV | [2.8.5](#lg-webos) |
 | Téléphone et tablette Android | [1.0.3](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/android-mobile-v1.0.3) | [1.0.3](#téléphones-et-tablettes-android) |
 
@@ -115,7 +115,9 @@ Les quatre canaux utilisent des manifestes signés. La vérification sur GitHub 
 
 ### Vérifications effectuées
 
-Les mises à jour Android mobile 1.0.2 vers 1.0.3 et TV 1.2.1 vers 1.2.2 ont été contrôlées sur émulateur. La navigation dans les catégories LG 2.8.5 et Windows 2.8.3 a été vérifiée sous Chromium avec un catalogue de test. Les essais sur les appareils physiques de ces versions restent à confirmer.
+Les mises à jour Android mobile 1.0.2 vers 1.0.3 et TV 1.2.2 vers 1.2.3 ont été contrôlées sur émulateur. La navigation dans les catégories LG 2.8.5 et Windows 2.8.3 a été vérifiée sous Chromium avec un catalogue de test. Les essais sur les appareils physiques de ces versions restent à confirmer.
+
+Sur Android TV 1.2.3, des essais sur émulateur avec un flux local ont vérifié la reprise de la même chaîne après deux expirations de segments espacées. Des pertes rapprochées peuvent toujours interrompre la lecture. Le comportement sur votre téléviseur dépend également du réseau, du flux et du décodeur.
 
 Le projet a confirmé des essais sur matériel pour Windows 2.7.0, LG webOS 2.7.0 et Android TV / Google TV 1.1.0. Les publications Windows et LG 2.7.2 et Android TV 1.1.2 indiquent que les contrôles logiciels ont réussi et que les essais sur matériel de ces révisions restent à confirmer.
 
