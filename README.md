@@ -62,31 +62,24 @@ Le guide, les pistes audio et les sous-titres dépendent du fournisseur, du flux
 
 ## Captures
 
-### Android TV · Liste des chaînes et aperçu du direct
+[**Galerie par appareil**](docs/captures.md) · [Windows](docs/captures.md#windows) · [LG webOS](docs/captures.md#lg-webos) · [Android TV et Google TV](docs/captures.md#android-tv-et-google-tv) · [Téléphone et tablette](docs/captures.md#android-mobile-et-tablette)
 
-[![Catégories, chaîne sélectionnée, aperçu du direct et accès au guide TV](assets/android-tv.png)](assets/android-tv.png)
+### Films et séries par catégorie
 
-*Version 1.0.0 sur émulateur Android TV. La chaîne et le programme affichés servent aux essais.*
+Choisissez une catégorie à gauche et parcourez les affiches à droite. Pour voir les derniers titres de votre catalogue, ouvrez **Ajouts récents** lorsque cette rubrique est disponible.
 
-<details>
-<summary><strong>LG webOS · Parcourir les films par catégorie</strong></summary>
+[![Films sur LG webOS avec la catégorie Jeunesse sélectionnée dans la colonne de gauche et les affiches à droite](assets/webos.png)](assets/webos.png)
 
-[![Choix de la catégorie au-dessus des affiches de films](assets/webos.png)](assets/webos.png)
+*LG webOS 2.8.5 · Films* — [Voir la fiche d’une série et ses épisodes](docs/captures.md#saisons-et-épisodes)
 
-*Version 2.6.0 de l’interface webOS dans un navigateur.*
+<p align="center">
+  <a href="assets/windows.png"><img src="assets/windows.png" width="410" alt="Windows, accueil avec le film à la une et la sélection du moment"></a>
+  <a href="assets/captures/windows-series.png"><img src="assets/captures/windows-series.png" width="410" alt="Windows, catégorie Séries 2026 et grille des affiches"></a>
+</p>
 
-</details>
+*Windows 2.8.3 · Accueil et Séries* — [Voir aussi les films et le guide TV](docs/captures.md#films)
 
-<details>
-<summary><strong>Windows · Écran de connexion</strong></summary>
-
-[![Formulaire de connexion Xtream Codes et choix du fond d’écran](assets/windows.png)](assets/windows.png)
-
-*Version 2.6.1 sous Windows.*
-
-</details>
-
-Ces captures montrent des versions antérieures. L’interface de votre version peut différer.
+Les interfaces Windows et LG ont été ouvertes dans Chromium à partir des paquets officiels. Les titres et les chaînes dépendent de votre abonnement. Sélectionnez une image pour l’agrandir.
 
 ## Questions fréquentes
 
