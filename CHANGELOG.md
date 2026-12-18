@@ -2,6 +2,16 @@
 
 Retrouvez les [téléchargements par appareil](README.md#téléchargements) et les [publications avec leurs dates et empreintes SHA-256](https://github.com/StreamLineTV-cpu/Streamline/releases).
 
+## Windows 2.8.6, Android TV et Google TV 1.2.6, LG webOS 2.8.8
+
+- Au démarrage du direct, le lecteur peut reprendre la chaîne après une erreur temporaire. Quand vous zappez, les anciennes demandes ne prennent plus la place de la chaîne sélectionnée.
+- Le lecteur vérifie les redirections des flux et peut renouveler un lien temporaire expiré pour le direct, les films et les épisodes.
+- Sur Windows, certains directs HLS et MPEG-TS avec une piste AC-3 ou E-AC-3 non prise en charge bénéficient d’une conversion audio locale en AAC. La vidéo reste inchangée.
+- Sur Android TV et Google TV, le lecteur recherche la piste audio intégrée lorsque la liste des codecs HLS est incomplète.
+- Sur LG webOS, l’aperçu attend que le service vidéo soit prêt avant d’ouvrir la chaîne.
+
+[Windows x64](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/windows-v2.8.6) · [Android TV et Google TV](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/android-tv-v1.2.6) · [LG webOS](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/webos-v2.8.8)
+
 ## Android TV et Google TV 1.2.3
 
 - Dans Séries, la liste des catégories masque aussi `|DE| PRIME 4K`. Les titres restent accessibles.
