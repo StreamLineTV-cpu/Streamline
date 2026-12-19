@@ -32,7 +32,7 @@ sha256sum "nom-du-fichier"
 
 ## Téléphones et tablettes Android
 
-[Publication mobile 1.0.3](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/android-mobile-v1.0.3) · Android 6 ou supérieur. Certains flux avec redirection vidéo nécessitent Android 7 ou supérieur.
+[Publication mobile 1.0.6](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/android-mobile-v1.0.6) · Android 6 ou supérieur. Certains flux avec redirection vidéo nécessitent Android 7 ou supérieur.
 
 1. Choisissez **APK mobile**, le même fichier pour téléphone et tablette. Le lien figure dans le texte de la publication, au-dessus des archives de code source.
 2. Après vérification, ouvrez le fichier APK sur l’appareil. Si Android demande une autorisation, accordez-la uniquement à la source choisie pour l’installation. Vous pouvez la retirer ensuite.
@@ -40,9 +40,11 @@ sha256sum "nom-du-fichier"
 
 Si vous utilisiez la version de test, la version officielle s’installe séparément et demande une nouvelle connexion.
 
-**Vous avez déjà la version officielle 1.0.2 ou une version antérieure ?** Installez la 1.0.3 par-dessus la version en place. Conservez l’application installée pour garder vos données.
+**Vous avez déjà la version officielle 1.0.2 ou une version antérieure ?** Installez la 1.0.6 par-dessus la version en place. Conservez l’application installée pour garder vos données.
 
 **À partir de la version 1.0.3**, ouvrez **Mon espace → Mises à jour**, ou **Mises à jour** sur l’écran de connexion. StreamLine affiche la version installée et signale toute nouvelle version. Lancez le téléchargement. Après vérification du fichier, choisissez **Installer**. Si Android vous demande d’autoriser cette source, accordez l’autorisation à StreamLine, revenez dans l’application et confirmez l’installation.
+
+**Image dans l’image** · Sur un appareil compatible sous Android 8 ou plus, lancez une vidéo sur le téléphone ou la tablette, puis touchez le bouton **Image dans l’image** ou revenez à l’accueil Android. Touchez la fenêtre puis le bouton d’agrandissement pour revenir au lecteur. Si la fenêtre ne s’ouvre pas, vérifiez l’autorisation **Image dans l’image** de StreamLine dans les paramètres Android.
 
 ## Android TV et Google TV
 
@@ -101,7 +103,7 @@ Si vous avez déjà installé la version indiquée pour votre appareil, vous êt
 | Windows x64 | [2.8.6](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/windows-v2.8.6) | [2.8.6](#windows-10-et-11-x64) |
 | Android TV et Google TV | [1.2.6](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/android-tv-v1.2.6) | [1.2.6](#android-tv-et-google-tv) |
 | LG webOS | [2.8.8](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/webos-v2.8.8) · Instructions sur la TV | [2.8.8](#lg-webos) |
-| Téléphone et tablette Android | [1.0.3](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/android-mobile-v1.0.3) | [1.0.3](#téléphones-et-tablettes-android) |
+| Téléphone et tablette Android | [1.0.6](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/android-mobile-v1.0.6) | [1.0.6](#téléphones-et-tablettes-android) |
 
 **Sur téléphone et tablette Android**, le mécanisme intégré est disponible à partir de la version 1.0.3. Pour une version antérieure, installez d’abord [l’APK mobile](../README.md#téléchargements) sans désinstaller StreamLine.
 

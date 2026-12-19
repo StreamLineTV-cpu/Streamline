@@ -2,6 +2,14 @@
 
 Retrouvez les [téléchargements par appareil](README.md#téléchargements) et les [publications avec leurs dates et empreintes SHA-256](https://github.com/StreamLineTV-cpu/Streamline/releases).
 
+## Téléphones et tablettes Android 1.0.6
+
+- Le mode **Picture-in-Picture** permet de continuer un direct, un film ou un épisode dans une fenêtre flottante sur les appareils compatibles à partir d’Android 8. Le lecteur conserve la session, la position et les pistes sélectionnées.
+- Démarrage du direct et zapping plus fiables, avec gestion des redirections autorisées et du renouvellement des liens vidéo expirés.
+- Correction du son de certains directs HLS et du clignotement des affiches sur tablette.
+
+[Publication Android mobile et tablette](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/android-mobile-v1.0.6) · [Installation](docs/installation.md#téléphones-et-tablettes-android)
+
 ## Windows 2.8.6, Android TV et Google TV 1.2.6, LG webOS 2.8.8
 
 - Au démarrage du direct, le lecteur peut reprendre la chaîne après une erreur temporaire. Quand vous zappez, les anciennes demandes ne prennent plus la place de la chaîne sélectionnée.
