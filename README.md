@@ -21,8 +21,8 @@ Sur Android, choisissez **APK mobile** pour l’écran tactile ou **APK TV** pou
 
 | Guide par appareil | Télécharger |
 | --- | --- |
-| [Téléphone ou tablette Android](docs/installation.md#téléphones-et-tablettes-android) | **[APK mobile 1.0.6][mobile]** · [SHA‑256][mobile-sha] |
-| [Android TV ou Google TV](docs/installation.md#android-tv-et-google-tv) | **[APK TV 1.2.6][tv]** · [SHA‑256][tv-sha] |
+| [Téléphone ou tablette Android](docs/installation.md#téléphones-et-tablettes-android) | **[APK mobile 1.0.7][mobile]** · [SHA‑256][mobile-sha] |
+| [Android TV ou Google TV](docs/installation.md#android-tv-et-google-tv) | **[APK TV 1.2.7][tv]** · [SHA‑256][tv-sha] |
 | [Windows 10 ou 11 x64](docs/installation.md#windows-10-et-11-x64) | **[EXE 2.8.6][win]** · [SHA‑256][win-sha] |
 | [Téléviseur LG webOS](docs/installation.md#lg-webos) | **[IPK 2.8.8][lg]** · [SHA‑256][lg-sha] |
 
@@ -32,7 +32,7 @@ Sur Android, choisissez **APK mobile** pour l’écran tactile ou **APK TV** pou
 
 Sur **LG webOS**, la TV vous avertit et affiche les instructions. Installez l’IPK depuis un ordinateur en mode développeur.
 
-Sur **téléphone et tablette Android**, ouvrez **Mon espace → Mises à jour** à partir de la version 1.0.3. Pour une version officielle plus ancienne, installez l’APK 1.0.6 sans désinstaller StreamLine. [Vérifier si votre version reçoit les mises à jour](docs/installation.md#mises-à-jour).
+Sur **téléphone et tablette Android**, ouvrez **Mon espace → Mises à jour** à partir de la version 1.0.3. Pour une version officielle plus ancienne, installez l’APK 1.0.7 sans désinstaller StreamLine. [Vérifier si votre version reçoit les mises à jour](docs/installation.md#mises-à-jour).
 
 L’installateur Windows n’a pas de certificat d’éditeur Authenticode. Gardez les protections du système activées. **Fire TV** est encore en cours d’évaluation.
 
@@ -44,7 +44,7 @@ StreamLine est un lecteur IPTV fourni **sans abonnement, chaîne ni playlist**. 
 
 - **Téléphone et tablette Android** — Saisissez votre identifiant et votre mot de passe. StreamLine sélectionne automatiquement le serveur.
 - **LG webOS 2.8.8** — L’écran de connexion demande votre nom d’utilisateur et votre mot de passe.
-- **Android TV et Google TV 1.2.6** — Saisissez votre nom d’utilisateur et votre mot de passe. L’écran ne demande pas d’adresse de serveur.
+- **Android TV et Google TV 1.2.7** — Saisissez votre nom d’utilisateur et votre mot de passe. L’écran ne demande pas d’adresse de serveur.
 - **Windows** — Préparez aussi l’adresse du serveur fournie avec votre abonnement. Si l’application la demande, privilégiez l’adresse HTTPS de votre fournisseur.
 
 Sur un appareil partagé, désactivez la mémorisation des identifiants. Vos favoris, votre historique et vos réglages restent sur l’appareil.
@@ -89,7 +89,7 @@ Les interfaces Windows et LG ont été ouvertes dans Chromium à partir des paqu
 Conservez le même profil et installez la nouvelle version par-dessus l’ancienne, sans effacer les données. Les favoris ne se synchronisent pas entre appareils.
 
 - **Téléphone et tablette Android** — À partir de la version 1.0.3, ouvrez **Mon espace → Mises à jour** ou **Mises à jour** sur l’écran de connexion.
-- **Android TV et Google TV** — Ouvrez **Paramètres → Mises à jour**, téléchargez la version 1.2.6 et confirmez son installation dans Android.
+- **Android TV et Google TV** — Ouvrez **Paramètres → Mises à jour**, téléchargez la version 1.2.7 et confirmez son installation dans Android.
 - **Windows** — Ouvrez **Paramètres → Mises à jour** et choisissez **Installer** après la vérification du fichier. Gardez votre compte Windows habituel.
 - **LG webOS** — Suivez les instructions de la TV pour [récupérer l’IPK 2.8.8][lg] et l’installer depuis votre ordinateur.
 
@@ -121,10 +121,10 @@ Ouvrez la chaîne en plein écran pour vérifier le son. Sur TV, réglez le volu
 
 [Retour aux téléchargements](#téléchargements)
 
-[mobile]: https://github.com/StreamLineTV-cpu/Streamline/releases/download/android-mobile-v1.0.6/StreamLine-Mobile-1.0.6.apk
-[mobile-sha]: https://github.com/StreamLineTV-cpu/Streamline/releases/download/android-mobile-v1.0.6/StreamLine-Mobile-1.0.6.apk.sha256
-[tv]: https://github.com/StreamLineTV-cpu/Streamline/releases/download/android-tv-v1.2.6/StreamLine-TV-1.2.6.apk
-[tv-sha]: https://github.com/StreamLineTV-cpu/Streamline/releases/download/android-tv-v1.2.6/StreamLine-TV-1.2.6.apk.sha256
+[mobile]: https://github.com/StreamLineTV-cpu/Streamline/releases/download/android-mobile-v1.0.7/StreamLine-Mobile-1.0.7.apk
+[mobile-sha]: https://github.com/StreamLineTV-cpu/Streamline/releases/download/android-mobile-v1.0.7/StreamLine-Mobile-1.0.7.apk.sha256
+[tv]: https://github.com/StreamLineTV-cpu/Streamline/releases/download/android-tv-v1.2.7/StreamLine-TV-1.2.7.apk
+[tv-sha]: https://github.com/StreamLineTV-cpu/Streamline/releases/download/android-tv-v1.2.7/StreamLine-TV-1.2.7.apk.sha256
 [win]: https://github.com/StreamLineTV-cpu/Streamline/releases/download/windows-v2.8.6/StreamLine-Setup-2.8.6-x64.exe
 [win-sha]: https://github.com/StreamLineTV-cpu/Streamline/releases/download/windows-v2.8.6/StreamLine-Setup-2.8.6-x64.exe.sha256
 [lg]: https://github.com/StreamLineTV-cpu/Streamline/releases/download/webos-v2.8.8/com.streamline.tv_2.8.8_all.ipk

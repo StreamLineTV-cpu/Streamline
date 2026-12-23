@@ -2,6 +2,13 @@
 
 Retrouvez les [téléchargements par appareil](README.md#téléchargements) et les [publications avec leurs dates et empreintes SHA-256](https://github.com/StreamLineTV-cpu/Streamline/releases).
 
+## Android mobile et tablette 1.0.7 · Android TV et Google TV 1.2.7
+
+- Le lecteur conserve les adresses HTTP ou HTTPS renvoyées pour le direct, les films et les épisodes. Les serveurs des listes HLS, des segments et des sous-titres peuvent être différents.
+- Les liens temporaires de longueur variable sont pris en charge. Le lecteur signale plus clairement les expirations de lien (HTTP 410).
+
+[Android mobile et tablette](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/android-mobile-v1.0.7) · [Android TV et Google TV](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/android-tv-v1.2.7)
+
 ## Téléphones et tablettes Android 1.0.6
 
 - Le mode **Picture-in-Picture** permet de continuer un direct, un film ou un épisode dans une fenêtre flottante sur les appareils compatibles à partir d’Android 8. Le lecteur conserve la session, la position et les pistes sélectionnées.

@@ -32,7 +32,7 @@ sha256sum "nom-du-fichier"
 
 ## Téléphones et tablettes Android
 
-[Publication mobile 1.0.6](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/android-mobile-v1.0.6) · Android 6 ou supérieur. Certains flux avec redirection vidéo nécessitent Android 7 ou supérieur.
+[Publication mobile 1.0.7](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/android-mobile-v1.0.7) · Android 6 ou supérieur.
 
 1. Choisissez **APK mobile**, le même fichier pour téléphone et tablette. Le lien figure dans le texte de la publication, au-dessus des archives de code source.
 2. Après vérification, ouvrez le fichier APK sur l’appareil. Si Android demande une autorisation, accordez-la uniquement à la source choisie pour l’installation. Vous pouvez la retirer ensuite.
@@ -40,7 +40,7 @@ sha256sum "nom-du-fichier"
 
 Si vous utilisiez la version de test, la version officielle s’installe séparément et demande une nouvelle connexion.
 
-**Vous avez déjà la version officielle 1.0.2 ou une version antérieure ?** Installez la 1.0.6 par-dessus la version en place. Conservez l’application installée pour garder vos données.
+**Vous avez déjà la version officielle 1.0.2 ou une version antérieure ?** Installez la 1.0.7 par-dessus la version en place. Conservez l’application installée pour garder vos données.
 
 **À partir de la version 1.0.3**, ouvrez **Mon espace → Mises à jour**, ou **Mises à jour** sur l’écran de connexion. StreamLine affiche la version installée et signale toute nouvelle version. Lancez le téléchargement. Après vérification du fichier, choisissez **Installer**. Si Android vous demande d’autoriser cette source, accordez l’autorisation à StreamLine, revenez dans l’application et confirmez l’installation.
 
@@ -48,13 +48,13 @@ Si vous utilisiez la version de test, la version officielle s’installe sépar�
 
 ## Android TV et Google TV
 
-[Publication TV 1.2.6](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/android-tv-v1.2.6) · Android TV 6 ou supérieur (API 23).
+[Publication TV 1.2.7](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/android-tv-v1.2.7) · Android TV 6 ou supérieur (API 23).
 
 **Depuis StreamLine 1.1.0 ou une version ultérieure**, ouvrez **Paramètres → Mises à jour**. Choisissez **Mettre à jour** ou **Télécharger la mise à jour**, puis **Installer**. Si Android demande une autorisation, accordez-la à StreamLine, revenez dans l’application et sélectionnez de nouveau **Installer**. Confirmez dans la fenêtre Android.
 
 **Première installation ou mise à jour manuelle**
 
-1. Téléchargez l’[APK TV 1.2.6](../README.md#téléchargements). Transférez le fichier vérifié sur l’appareil et ouvrez-le avec l’installateur Android.
+1. Téléchargez l’[APK TV 1.2.7](../README.md#téléchargements). Transférez le fichier vérifié sur l’appareil et ouvrez-le avec l’installateur Android.
 2. Si Android le demande, autorisez l’installation pour cette source uniquement. Confirmez avec la télécommande.
 3. Ouvrez StreamLine. Si l’écran de connexion apparaît, saisissez votre nom d’utilisateur et votre mot de passe.
 
@@ -101,9 +101,9 @@ Si vous avez déjà installé la version indiquée pour votre appareil, vous êt
 | Plateforme | Version du canal intégré | Installation manuelle |
 | --- | --- | --- |
 | Windows x64 | [2.8.6](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/windows-v2.8.6) | [2.8.6](#windows-10-et-11-x64) |
-| Android TV et Google TV | [1.2.6](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/android-tv-v1.2.6) | [1.2.6](#android-tv-et-google-tv) |
+| Android TV et Google TV | [1.2.7](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/android-tv-v1.2.7) | [1.2.7](#android-tv-et-google-tv) |
 | LG webOS | [2.8.8](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/webos-v2.8.8) · Instructions sur la TV | [2.8.8](#lg-webos) |
-| Téléphone et tablette Android | [1.0.6](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/android-mobile-v1.0.6) | [1.0.6](#téléphones-et-tablettes-android) |
+| Téléphone et tablette Android | [1.0.7](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/android-mobile-v1.0.7) | [1.0.7](#téléphones-et-tablettes-android) |
 
 **Sur téléphone et tablette Android**, le mécanisme intégré est disponible à partir de la version 1.0.3. Pour une version antérieure, installez d’abord [l’APK mobile](../README.md#téléchargements) sans désinstaller StreamLine.
 
@@ -116,6 +116,8 @@ Si vous avez déjà installé la version indiquée pour votre appareil, vous êt
 Les quatre canaux utilisent des manifestes signés. La vérification sur GitHub n’envoie ni vos identifiants Xtream, ni vos recherches, ni votre bibliothèque. Aucune mise à jour ne nécessite votre mot de passe IPTV.
 
 ### Vérifications effectuées
+
+Les APK Android 1.0.7 et 1.2.7 utilisent les mêmes certificats que les versions officielles précédentes de chaque application. Les essais de lecture sur téléphone et tablette ont utilisé des flux locaux sur émulateur. Sur l’émulateur Android TV, un direct HLS passant par quatre redirections a dépassé le délai de démarrage. La lecture sur Google TV reste à vérifier.
 
 La mise à jour Android TV de 1.2.3 vers 1.2.6 a été contrôlée sans désinstallation sur émulateur. L’installateur Windows 2.8.6 a été testé sous Wine. L’interface LG webOS 2.8.8 a été testée dans Chromium à partir de l’IPK extrait. Les essais utilisent un catalogue et des flux locaux. Ils ne valident ni la sortie audio physique, ni les chaînes d’un fournisseur, ni l’installation sur un téléviseur LG.
 
