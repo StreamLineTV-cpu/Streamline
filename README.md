@@ -23,7 +23,7 @@ Sur Android, choisissez **APK mobile** pour l’écran tactile ou **APK TV** pou
 | --- | --- |
 | [Téléphone ou tablette Android](docs/installation.md#téléphones-et-tablettes-android) | **[APK mobile 1.0.7][mobile]** · [SHA‑256][mobile-sha] |
 | [Android TV ou Google TV](docs/installation.md#android-tv-et-google-tv) | **[APK TV 1.2.7][tv]** · [SHA‑256][tv-sha] |
-| [Windows 10 ou 11 x64](docs/installation.md#windows-10-et-11-x64) | **[EXE 2.8.6][win]** · [SHA‑256][win-sha] |
+| [Windows 10 ou 11 x64](docs/installation.md#windows-10-et-11-x64) | **[EXE 2.8.7][win]** · [SHA‑256][win-sha] |
 | [Téléviseur LG webOS](docs/installation.md#lg-webos) | **[IPK 2.8.8][lg]** · [SHA‑256][lg-sha] |
 
 **Avant l’installation**, [vérifiez l’empreinte SHA-256 du fichier](docs/installation.md#contrôle-du-fichier). En cas de différence, ne l’installez pas.
@@ -125,7 +125,7 @@ Ouvrez la chaîne en plein écran pour vérifier le son. Sur TV, réglez le volu
 [mobile-sha]: https://github.com/StreamLineTV-cpu/Streamline/releases/download/android-mobile-v1.0.7/StreamLine-Mobile-1.0.7.apk.sha256
 [tv]: https://github.com/StreamLineTV-cpu/Streamline/releases/download/android-tv-v1.2.7/StreamLine-TV-1.2.7.apk
 [tv-sha]: https://github.com/StreamLineTV-cpu/Streamline/releases/download/android-tv-v1.2.7/StreamLine-TV-1.2.7.apk.sha256
-[win]: https://github.com/StreamLineTV-cpu/Streamline/releases/download/windows-v2.8.6/StreamLine-Setup-2.8.6-x64.exe
-[win-sha]: https://github.com/StreamLineTV-cpu/Streamline/releases/download/windows-v2.8.6/StreamLine-Setup-2.8.6-x64.exe.sha256
+[win]: https://github.com/StreamLineTV-cpu/Streamline/releases/download/windows-v2.8.7/StreamLine-Setup-2.8.7-x64.exe
+[win-sha]: https://github.com/StreamLineTV-cpu/Streamline/releases/download/windows-v2.8.7/StreamLine-Setup-2.8.7-x64.exe.sha256
 [lg]: https://github.com/StreamLineTV-cpu/Streamline/releases/download/webos-v2.8.8/com.streamline.tv_2.8.8_all.ipk
 [lg-sha]: https://github.com/StreamLineTV-cpu/Streamline/releases/download/webos-v2.8.8/com.streamline.tv_2.8.8_all.ipk.sha256

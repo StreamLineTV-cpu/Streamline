@@ -69,9 +69,9 @@ Sur un appareil de développement déjà associé, `adb install -r nom-du-fichie
 
 ## Windows 10 et 11 x64
 
-[Publication Windows 2.8.6](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/windows-v2.8.6)
+[Publication Windows 2.8.7](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/windows-v2.8.7)
 
-**Depuis StreamLine 2.7.0 ou une version ultérieure**, ouvrez **Paramètres → Mises à jour**. Lancez le téléchargement de la version 2.8.6 et choisissez **Installer** après vérification. Si vous annulez, rouvrez la version installée.
+**Depuis StreamLine 2.7.0 ou une version ultérieure**, ouvrez **Paramètres → Mises à jour**. Lancez le téléchargement de la version 2.8.7 et choisissez **Installer** après vérification. Si vous annulez, rouvrez la version installée.
 
 **Première installation ou mise à jour manuelle**
 
@@ -100,7 +100,7 @@ Si vous avez déjà installé la version indiquée pour votre appareil, vous êt
 
 | Plateforme | Version du canal intégré | Installation manuelle |
 | --- | --- | --- |
-| Windows x64 | [2.8.6](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/windows-v2.8.6) | [2.8.6](#windows-10-et-11-x64) |
+| Windows x64 | [2.8.7](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/windows-v2.8.7) | [2.8.7](#windows-10-et-11-x64) |
 | Android TV et Google TV | [1.2.7](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/android-tv-v1.2.7) | [1.2.7](#android-tv-et-google-tv) |
 | LG webOS | [2.8.8](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/webos-v2.8.8) · Instructions sur la TV | [2.8.8](#lg-webos) |
 | Téléphone et tablette Android | [1.0.7](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/android-mobile-v1.0.7) | [1.0.7](#téléphones-et-tablettes-android) |

@@ -2,6 +2,15 @@
 
 Retrouvez les [téléchargements par appareil](README.md#téléchargements) et les [publications avec leurs dates et empreintes SHA-256](https://github.com/StreamLineTV-cpu/Streamline/releases).
 
+## Windows 2.8.7
+
+- **Audio en français.** Sur les films et séries multilingues, le lecteur privilégie la piste française lorsqu’elle est identifiée. Le menu Audio permet de changer de langue.
+- **Compatibilité audio.** Sur les fichiers MKV et MP4 compatibles, le lecteur peut convertir localement une piste AC-3, E-AC-3 ou DTS non prise en charge en AAC stéréo, sans réencoder la vidéo.
+- **Sous-titres intégrés.** Le menu Sous-titres propose les pistes de texte SRT, ASS/SSA, WebVTT et texte MP4 disponibles, y compris pendant l’adaptation audio. Les pistes au format image et les effets avancés ASS ne sont pas pris en charge.
+- **Déplacements et pause.** Le changement de piste conserve la position et l’état de pause. Après plusieurs sauts rapides, le lecteur prend en compte la dernière position demandée.
+
+[Windows x64](https://github.com/StreamLineTV-cpu/Streamline/releases/tag/windows-v2.8.7)
+
 ## Android mobile et tablette 1.0.7 · Android TV et Google TV 1.2.7
 
 - Le lecteur conserve les adresses HTTP ou HTTPS renvoyées pour le direct, les films et les épisodes. Les serveurs des listes HLS, des segments et des sous-titres peuvent être différents.
